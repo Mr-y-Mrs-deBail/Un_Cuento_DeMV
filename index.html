@@ -1,0 +1,2698 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Un Cuento Navideño MV</title>
+</head>
+
+<body class="is-cover">
+
+  <div class="snow-layer" id="snow" aria-hidden="true">
+    <span class="star-glow" style="top: 18%; left: 67%; --d: 6.5s; --delay: 0s;"></span>
+    <span class="star-glow" style="top: 34%; left: 58%; --d: 8s; --delay: -2.2s;"></span>
+    <span class="star-glow" style="top: 14%; left: 56%; --d: 7.2s; --delay: -4.1s;"></span>
+    <span class="star-glow" style="top: 64%; left: 32%; --d: 9s; --delay: -1.3s;"></span>
+    <span class="shooting-star" style="--top: 14%; --left: 78%; --dur: 18s; --delay: -5s;"></span>
+    <span class="shooting-star shooting-star--left" style="--top: 62%; --left: 26%; --dur: 23s; --delay: -13s;"></span>
+  </div>
+
+  <main class="story d-flex flex-column justify-content-between min-vh-100 py-4 px-3" id="story" aria-label="Cuento interactivo">
+    
+    <!-- Portada -->
+     
+    <article class="page page--cover my-auto text-center w-100" data-page="0" data-requires-interaction="false">
+      <div class="page__content">
+        <div class="book-cover mx-auto">
+          <div class="book-cover__inner d-flex flex-column justify-content-center align-items-center">
+            <span class="book-cover__tag">Edición Especial</span>
+            <h1 class="christmas-title christmas-gold-gif">Una Mágica Aventura!</h1>
+            <button type="button" class="btn btn-link text-decoration-none start-reading-btn mt-4 p-2" id="startReadingBtn">
+              <i class="bi bi-book-half me-2" aria-hidden="true"></i>
+              <span>Abrir libro</span>
+              <i class="bi bi-chevron-right ms-1" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <!-- Página 1 -->
+
+    <article class="page page--1 page--dedication my-auto text-center w-100" data-page="1" data-requires-interaction="false" hidden>
+      <div class="page__content mx-auto">
+        <i class="bi bi-heart-fill dedication-heart" aria-hidden="true"></i>
+        <div class="story__slot" data-slot="page-1"></div>
+        <p class="story__text dedication-text mb-0">Para mi persona favorita:
+          <br>Que ilumina mis días incluso desde lejos; espero esta pequeña aventura te saque una sonrisa en este fin de año.</p>
+      </div>
+    </article>
+    
+    <!-- Página 2 -->
+     
+    <article class="page page--2" data-page="2" data-requires-interaction="false" hidden>
+      <div class="page__content">
+        <p class="story__text">
+          Érase una vez una personita muy linda que vivía en una casita de nubes. Estaba en su habitación pensando y pensando, y se decía a sí misma que no tenía idea de qué regalarle en Navidad a su persona favorita.
+        </p>
+        <!-- imagen -->
+         <div class="story__slot" data-slot="page-2">
+          <img class="home" src="img/home.gif" alt="">
+        </div>
+      </div>
+    </article>
+    
+    <!-- PÁGINA 3 -->
+     
+    <article class="page page--3" data-page="3" data-requires-interaction="true">
+      <div class="page__content text-center">
+        <p class="story__text mb-3">
+          ¿Y quién era su persona favorita? <br> 
+          Alguien súper lindo, de esos que con una sonrisa derretían el corazón… <br> Y esa personita eres tú, mi amor.        
+        </p>
+        
+        <div class="story__slot" data-slot="page-3">
+          <span class="cuento-destello cuento-destello--page3" aria-hidden="true"></span>
+          <button type="button" class="boy-reveal-btn is-silhouette" id="page3BoyBtn" aria-pressed="false" aria-label="Toca la silueta para iluminarlo">
+            <img class="boy-stars-bg" src="img/stars.gif" alt="" aria-hidden="true" />
+            
+            <svg class="boy-reveal-svg" viewBox="0 0 240 230" aria-hidden="true">
+              
+              <defs>
+                <clipPath id="boyLeftEyeRetroClip">
+                  <path d="M 92 101 H 112 V 117 Q 102 110 92 117 Z" />
+                </clipPath>
+                <clipPath id="boyRightEyeRetroClip">
+                  <path d="M 128 101 H 148 V 117 Q 138 110 128 117 Z" />
+                </clipPath>
+              </defs>
+              
+              <!-- Corazones -->
+               <g class="boy-hearts-layer">
+                <g class="boy-heart-wrap boy-heart-wrap--left">
+                  <path class="boy-heart boy-heart--left" d="M 54 44 c0-7 10-7 10 0 0 7-10 12.5-10 12.5S44 51 44 44 c0-7 10-7 10 0z" fill="#ff4d6d" />
+                </g>
+                <g class="boy-heart-wrap boy-heart-wrap--right">
+                  <path class="boy-heart boy-heart--right" d="M 184 54 c0-7.5 11-7.5 11 0 0 7.5-11 13.5-11 13.5S173 61.5 173 54 c0-7.5 11-7.5 11 0z" fill="#ff4d6d" />
+                </g>
+              </g>
+              
+              <!-- Camisa -->
+               <path class="boy-shirt" d="M64 213c2-33 19-50 56-50s54 17 56 50z" fill="#dc143c" />
+
+               <!-- Cuello -->
+                <rect class="boy-skin-shadow" x="106" y="152" width="28" height="24" rx="10" fill="#d4a77c" />
+
+                <!-- Cabeza -->
+                <path class="boy-skin" d="M74 114c0-25 20-43 46-43s46 18 46 43c0 27-18 49-46 49s-46-22-46-49z" fill="#e8c096" />
+
+                <!-- Orejitas -->
+                <g class="boy-ears" transform="translate(0, 0)">
+                  <ellipse class="boy-skin" cx="73" cy="115" rx="7" ry="11" fill="#e8c096" />
+                  <ellipse class="boy-skin" cx="167" cy="115" rx="7" ry="11" fill="#e8c096" />
+                </g>
+
+                <!-- mechón principal -->
+                <path class="boy-bang-lock" transform="translate(-29, -6)" d="M 96 86 C 103 97 111 106 118 112 C 120 113 122 112 121 109 C 118 99 116 90 115 83 Z" fill="#18181d" />
+
+                <g class="boy-bang-extra-tip" transform="translate(-35, -20)">
+                  <path class="boy-bang-lock" d="M 146 84 C 133 88 125 94 117 111 C 115.8 113.5 117.5 115.2 120 113.8 C 129 108 139 101 148 93 Z" fill="#18181d" />
+                </g>
+
+                <g class="boy-bang-extra-tip" transform="translate(-26, -17)">
+                  <path class="boy-bang-lock" d="M 146 84 C 133 88 125 94 117 111 C 115.8 113.5 117.5 115.2 120 113.8 C 129 108 139 101 148 93 Z" fill="#18181d" />
+                </g>
+
+                <g class="boy-bang-extra-tip" transform="translate(8, -20)">
+                  <path class="boy-bang-lock" d="M 146 84 C 133 88 125 94 117 111 C 115.8 113.5 117.5 115.2 120 113.8 C 129 108 139 101 148 93 Z" fill="#18181d" />
+                </g>
+
+                <g class="boy-bang-extra-tip" transform="translate(-10, -18)">
+                  <path class="boy-bang-lock" d="M 146 84 C 133 88 125 94 117 111 C 115.8 113.5 117.5 115.2 120 113.8 C 129 108 139 101 148 93 Z" fill="#18181d" />
+                </g>
+
+                <g class="boy-bang-small-left" transform="translate(25, -5)">
+                  <path class="boy-bang-lock" d="M 141 85 C 132 87 128 94 123 99 C 122 100 123 102 125 102 C 132 100 138 97 143 93 Z" fill="#18181d" />
+                </g>
+
+                <g class="boy-bang-small-left" transform="translate(19, 1)">
+                  <path class="boy-bang-lock" d="M 141 85 C 132 87 128 94 123 99 C 122 100 123 102 125 102 C 132 100 138 97 143 93 Z" fill="#18181d" />
+                </g>
+
+                <g class="boy-bang-extra-tip" transform="translate(15, -13)">
+                  <path class="boy-bang-lock" d="M 146 84 C 133 88 125 94 117 111 C 115.8 113.5 117.5 115.2 120 113.8 C 129 108.5 139 101.5 148 93 Z" fill="#18181d" />
+                </g>
+
+                <!-- oreja izquierda -->
+                <g class="boy-hair-ear-left-1" transform="translate(2, 7)">            
+                  <path class="boy-hair" d="M 82 72 C 70 81 61 88 58.2 93.5 C 57.5 95.2 58.5 96.8 60.5 97.2 C 67.5 98.8 74 101.5 80 105 Z" fill="#18181d" />          
+                </g>
+ 
+                <g class="boy-hair-ear-left-2" transform="translate(4, -2)">         
+                  <path class="boy-hair" d="M 65 98 Q 68 103 76 125 Q 82 110 83 94 Z" fill="#18181d" />         
+                </g>
+         
+                <g class="boy-hair-ear-left-3" transform="translate(5, -9)">         
+                  <path class="boy-hair" d="M 82 72 Q 68 80 58 93 Q 70 97 80 105 Z" fill="#18181d" />         
+                </g>
+         
+                <!-- oreja derecha -->
+                <g class="boy-hair-ear-right-1" transform="translate(10, 5)">         
+                  <path class="boy-hair" d="M 148 72 Q 162 80 172 93 Q 160 97 150 105 Z" fill="#18181d" />         
+                </g>
+         
+                <g class="boy-hair-ear-right-2" transform="translate(4, -1)">         
+                  <path class="boy-hair" d="M 165 98 Q 162 113 154 125 Q 148 110 147 94 Z" fill="#18181d" />         
+                </g>   
+
+                <g class="boy-hair-ear-right-3" transform="translate(6, -9)">                  
+                  <path class="boy-hair" d="M 148 72 Q 162 80 172 93 Q 160 97 150 105 Z" fill="#18181d" />                  
+                </g>
+         
+                <!-- flequito base -->         
+                <g class="boy-hair-group" transform="translate(120 82) scale(0.68) translate(-99 -88)">         
+                  <path class="boy-hair" d="M 155.1 75.5 C 167.2 70.5 165.4 50.5 165.4 50.5 C 146.2 58.2 135.4 50.8 135.4 50.8 C 133.8 40.5 139.2 28.5 139.2 28.5 C 125.6 28.5 109.2 43.8 109.2 43.8 C 101.0 46.8 102.6 25.0 102.6 25.0 C 102.6 25.0 89.2 25.0 79.2 46.8 C 79.2 46.8 68.8 42.8 56.2 28.5 C 56.2 28.5 48.8 46.8 56.2 58.2 C 56.2 58.2 37.5 49.5 27.2 62.5 C 27.2 62.5 32.1 73.5 43.6 75.8 C 43.6 75.8 20.8 91.5 43.6 138.5 L 43.6 102.3 C 43.6 99.7 44.3 97.1 45.2 94.8 C 48.8 86.0 59.3 82.4 68.5 85.7 C 73.4 87.3 82.6 89.3 99.3 89.3 C 116.0 89.3 125.2 87.3 130.1 85.7 C 139.3 82.4 149.8 86.0 153.4 94.8 C 154.3 97.1 155.1 99.7 155.1 102.3 L 155.1 138.0 C 177.8 92.5 155.1 75.5 155.1 75.5 Z" fill="#18181d" />         
+                  <path class="boy-hair-shade" d="M 155.1 76.2 C 167.2 71.6 164.9 53.3 164.9 53.3 C 162.6 54.3 160.6 54.9 158.3 55.3 C 158.7 60.2 158.0 72.3 148.5 76.2 Z" fill="#2c2f3a" />         
+                  <path class="boy-hair-shade" d="M 135.4 50.8 C 133.8 40.5 139.2 28.5 139.2 28.5 C 135.2 29.0 132.0 31.5 129.8 34.5 C 131.5 39.8 131.0 46.2 127.8 52.0 C 131.0 51.4 133.5 51.0 135.4 50.8 Z" fill="#2c2f3a" />         
+                  <path class="boy-bang-shade" d="M 50.0 76.2 C 38.5 73.6 33.6 63.1 33.6 63.1 C 36.9 59.2 41.1 57.2 45.7 56.9 C 39.5 56.2 32.3 56.9 27.3 63.1 C 27.3 63.1 32.2 73.9 43.7 76.2 Z" fill="#323642" />         
+                </g>
+         
+                <!-- Cejas -->         
+                <path class="boy-brow" d="M93 97c4-3 10-3 14 0M133 97c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="3.5" stroke-linecap="round" />
+         
+                <!-- Mejillas -->         
+                <ellipse class="boy-cheek" cx="92" cy="122" rx="8" ry="5.5" fill="#ec544386" />         
+                <ellipse class="boy-cheek" cx="148" cy="122" rx="8" ry="5.5" fill="#ec544386" />
+         
+                <!-- Ojos -->         
+                <g class="boy-eye-group boy-eye-group--left" clip-path="url(#boyLeftEyeRetroClip)">         
+                  <g class="boy-eye-wink-inner">         
+                    <circle class="boy-eye-white" cx="102" cy="112" r="9.5" fill="#fff" />         
+                    <circle class="boy-pupil" cx="102" cy="112" r="5.2" fill="#141418" />         
+                    <circle class="boy-eye-shine-main" cx="100.1" cy="110.2" r="1.7" fill="#fff" />         
+                    <circle class="boy-eye-shine-sub" cx="103.9" cy="113.6" r="0.9" fill="#fff" />         
+                  </g>         
+                </g>
+         
+                <g class="boy-eye-group boy-eye-group--right" clip-path="url(#boyRightEyeRetroClip)">         
+                  <g class="boy-eye-wink-inner boy-eye-wink-inner--right">         
+                    <circle class="boy-eye-white" cx="138" cy="112" r="9.5" fill="#fff" />         
+                    <circle class="boy-pupil" cx="138" cy="112" r="5.2" fill="#141418" />         
+                    <circle class="boy-eye-shine-main" cx="136.1" cy="110.2" r="1.7" fill="#fff" />         
+                    <circle class="boy-eye-shine-sub" cx="139.9" cy="113.6" r="0.9" fill="#fff" />         
+                  </g>         
+                </g>
+         
+                <!-- Nariz -->         
+                <path class="boy-nose" d="M126 122c0-1.6-2.4-2.8-5.2-2.7s-5.2 1.3-5.2 2.9c.1 1.5 10.5 1.4 10.4-.2z" fill="#c7996e" />
+         
+                <!-- boca -->         
+                <path class="boy-mouth" d="M 106 135.5 L 110 137 L 107.5 140 Z" fill="#c7996e" />         
+                <path class="boy-teeth" d="M 106.5 135.5 Q 120 141.3 134.8 136 Q 131 139.5 132.1 144.5 Q 116 151 109.5 144.5 Q 108.5 139.3 107.5 134.5 Z" fill="#fffdfa" />         
+                <path d="M 106 135 Q 120 141 136 136.5" fill="none" stroke="#c7996e" stroke-width="1.15" stroke-linecap="round" />         
+                <path d="M 105 136.5 Q 106.5 134.5 107 133.5" fill="none" stroke="#c7996e" stroke-width="1.1" stroke-linecap="round" />         
+                <path d="M 132.5 137.5 Q 131 141.5 132.5 144.8" fill="none" stroke="#c7996e" stroke-width="1" stroke-linecap="round" />         
+                <path d="M 107.6 139 Q 110 153 133.5 145" fill="none" stroke="#c7996e" stroke-width="1.1" stroke-linecap="round" />         
+                <path d="M 127.8 141.4 Q 129.6 141.8 131.4 141.2" fill="none" stroke="#c7996e" stroke-width="0.7" stroke-linecap="round" />        
+              </svg>      
+            </button>
+
+          <p class="boy-reveal-msg" id="page3Msg" aria-live="polite"></p>
+        </div>
+      </div>
+    </article>
+        
+    <!-- PÁGINA 4 -->
+
+    <article class="page page--4" data-page="4" data-requires-interaction="true" aria-hidden="true" hidden>
+      <div class="page__content">
+        <p class="story__text">
+          ¿Me ayudas a encontrar el regalo perfecto para ti? <br>
+          Aunque estés muy lejitos, es una misión muy importante: <br> Debe ser el regalo más lindo y perfecto que exista en la galaxia mi amor.
+        </p>
+            
+        <!-- imagen y botones de misión -->
+        <div class="story__slot" data-slot="page-4">
+          <div class="mission-stage" id="page4MissionStage">
+            <img class="mision" src="img/mision.png" alt="Detective de la misión navideña" />
+
+            <div class="mission-actions" id="page4MissionActions">
+              <button type="button" class="mission-btn mission-btn--yes" id="page4YesBtn">
+                ¡Sí, acepto!
+              </button>
+
+              <button type="button" class="mission-btn mission-btn--no" id="page4NoBtn">
+                No
+              </button>
+            </div>
+            
+            <p class="mission-tease" id="page4MissionTease" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <!-- PÁGINA 5 -->
+     
+    <article class="page page--5" data-page="5" data-requires-interaction="false" aria-hidden="true" hidden>
+      <div class="page__content">
+        <p class="story__text">
+          Así que pensemos como el osito Pooh, con la manita en la cabeza: <br> Piensa, piensa, piensa...
+        </p>
+        <!-- imagen -->
+         <div class="story__slot" data-slot="page-5">
+          <img class="piensa" src="img/piensa.gif" alt="" />
+        </div>
+      </div>
+    </article>
+    
+    <!-- PÁGINA 6 -->
+     <article class="page page--6" data-page="6" data-requires-interaction="true" aria-hidden="true" hidden>
+      <div class="page__content">
+        <p class="story__text">
+      <p class="story__text">
+        <span class="page6-intro">¡Ajá! ¡Ya sé mi amor!</span>
+        <span class="page6-rest"><br>¡Tararán! ¿Qué tal este globito?<br>Lo inflé con tanto amor y cariño que quedó algo delicadito...</span>
+      </p>
+      
+      <!-- svg interactivo de globo -->
+       <div class="story__slot" data-slot="page-6">
+        <div class="kid-balloon-stage is-happy-only" id="page6BalloonStage">
+          <button type="button" class="kid-tap-btn" id="page6KidBtn" aria-label="Toca a la niña para ver su globito">
+
+            <!-- Destello universal -->
+            <span class="cuento-destello cuento-destello--page6" aria-hidden="true"></span>
+
+            <svg class="m-button__kid" viewBox="0 0 300 300" aria-hidden="true">
+              <defs>
+                <radialGradient id="page6BalloonGrad" cx="186.95" cy="-179.25" r="58.2334" fx="218.4946" fy="-209.7223" gradientTransform="matrix(1 0 0 1 0 270)" gradientUnits="userSpaceOnUse">
+                  <stop offset="0" stop-color="#ff8080"/>
+                  <stop offset="1" stop-color="#d12a2a"/>
+                </radialGradient>
+              </defs>
+              
+              <g class="m-button__kid-wrapper">
+
+                <!-- ==================== pelo largo ==================== -->
+                <g class="kid-hair">
+                  <path class="kid-hair__back" d="M 76 152 c -10 34 -21 82 -5 135 2 38 6 33 12 40  h 74 c 8 -16 9 -27 11 -8 6 -53 5 -101 -5 -135 -10 -28 -34 -40 -46 -40 s -36 12 -46 40 z" fill="#18181d"/>
+                  <path class="kid-hair__side-l" d="M 74 135 c -8 32 -9 76 -4 122 2 18 6 32 10 42 l 12 -3 c -5 -14 -8 -32 -9 -54 -2 -36 3 -72 9 -96 l -18 -11 z" fill="#1f1f26"/>
+                  <path class="kid-hair__side-r" d="M 159 135 c 8 32 9 76 4 122-2 18-6 32-10 42l-12-3c5-14 8-32 9-54 2-36-3-72-9-96l18-11z" fill="#1f1f26"/>
+                </g>
+
+                <!-- ==================== CAMISA, CUELLO Y MANOS ==================== -->
+
+              <!-- pose 1 -->
+              <g class="kid-arm-pose kid-arm-pose--idea">
+                <!-- Bracito  -->
+                <path class="kid-idea-arm" d="M 150 241 C 179 262, 178 272, 180 223" fill="none" stroke="#e8c3a3" stroke-width="15.5" stroke-linecap="round"/>
+
+                <!-- Manita -->
+                <path class="kid-idea-hand" d="M 190.6 210.4c 1.7 6.3-.7 14.9-6.4 16.2-5.7 1.3-11.9-1.5-13.6-7.8s2.9-15.2 8.8-14.5c6.1.7 10.3 2.7 11.2 6.1z" fill="#f8d9be"/>
+
+                <!-- Foquito encendido -->
+                <g class="kid-idea-bulb">
+                  <path d="M 180 177.5c-4.4 0-8 3.5-8 7.9 0 2.8 1.5 5.2 3.7 6.6.7.4 1.1 1.1 1.2 1.9h6.2c.1-.8.5-1.5 1.2-1.9 2.2-1.4 3.7-3.8 3.7-6.6 0-4.4-3.6-7.9-8-7.9z" fill="#ffff00" stroke="#f0d53c" stroke-width="1"/>
+                  <rect x="177.5" y="194.2" width="5" height="3.2" rx="0.5" fill="#adb5bd"/>
+                  <path d="M170.5 174.2l1.8 1.8M176.2 171.5l0.6 2.3M184.2 171.5l-0.6 2.3M189.8 174.2l-1.8 1.8" stroke="#ffd166" stroke-width="1.5" stroke-linecap="round"/>
+                </g>
+              </g>
+
+              <!-- POSE 2: Brazo derecho sosteniendo el globo -->
+              <g class="kid-arm-pose kid-arm-pose--balloon">
+                <path d="M162.3 241.3s7.1 5.4 10.1 7.4c1 .7 6.1-6.3 6.1-6.3l11.8 12.8s-13.5 8.5-14.7 9.3c-3.6 2.5-13-2.1-17.5-4.1-4.4-2-4.8-7-4.8-7l5-10 4-2.1z" fill="#e8c3a3"/>
+              </g>
+
+              <!-- Camisa -->
+              <path class="kid-shirt" d="M81.4 254.9H70.9c0-19.4 16.3-29.2 25.6-30.4h37.4c16.1 0 32.4 17.7 33.3 19.2-2 1.7-9.1 13-8.2 17.7.1.5-11.2-1.3-12-1.8-.7 1.2 1.1 41.6 1.1 41.6l-66.4-1.1-.3-45.2z" fill="#fd4045"/>
+
+              <!-- Manga izquierda y cuello -->
+              <path d="M 73.7 254.9h12l4.1 46-11.5.1c-.1.1-4.2-32.4-4.6-46.1M128 228.2c0 4.5-6.7 5.7-12.2 5.7s-12.2-1.6-12.2-5.7v-20.6H128v20.6z" fill="#f8d9be"/>
+              <path d="M128 221.1s-6.7 1.6-12.2 1.6-12.2-1.5-12.2-1.5v-24.8H128v24.7z" fill="#e8c3a3"/>
+
+              <!-- Mano izquierda -->
+              <g class="kid-hand kid-hand--left">
+                <path d="M78.5 300.5c-1.8 4.2.4 9.2 4.6 10.8 4 1.5 8.8-.5 10.7-4.3 1.7-3.4.6-7.6-2.4-9.7-2.7-1.9-6.6-1.6-9.3.6" fill="#f8d9be"/>
+              </g>
+
+              <!-- Oreja derecha -->
+              <path d="M152.5 178.8c4.5 1.6 10.8-4.7 11.2-11.2.4-6.6-3.7-12.2-9.7-12.5.2 7.8-.2 16.1-1.5 23.7z" fill="#f8d9be"/>
+
+              <!-- ==================== CABEZA ==================== -->
+              <path class="kid-skin" d="M159.7 160.3c0 33.5-12.2 60.5-40.4 60.5-27.7 0-50-27.1-50-60.7s28.1-36.4 46.4-36.4c23.9-.1 44 3 44 36.6z" fill="#f8d9be"/>
+
+              <!-- ==================== OREJAS ==================== -->
+              <g class="kid-ears">
+                <!-- Oreja izquierda -->
+                <ellipse class="kid-ear kid-ear--left" cx="70.5" cy="168" rx="6.5" ry="10" fill="#f8d9be"/>
+                <!-- Oreja derecha -->
+                <ellipse class="kid-ear kid-ear--right" cx="159.5" cy="168" rx="6.5" ry="10" fill="#f8d9be"/>
+              </g>
+
+              <!-- ==================== OJOS ==================== -->
+              <defs>
+                <clipPath id="kid-eye-left-clip">
+                  <path d="M 91.5 174 C 91.5 159, 96.5 152, 103.5 152 C 110.5 152, 115.5 159, 115.5 174 Q 103.5 168 91.5 174 Z" />
+                </clipPath>
+                <clipPath id="kid-eye-right-clip">
+                  <path d="M 123.7 174 C 123.7 159, 128.7 152, 135.7 152 C 142.7 152, 147.7 159, 147.7 174 Q 135.7 168 123.7 174 Z" />
+                </clipPath>
+              </defs>
+
+              <!-- Ojos 1  -->
+              <g class="kid-eyes kid-eyes--intro happy worried sad">
+                <!-- Ojo izquierdo -->
+                <g>
+                  <path d="M 91.5 174 C 91.5 159, 96.5 152, 103.5 152 C 110.5 152, 115.5 159, 115.5 174 Q 103.5 168 91.5 174 Z" fill="#fff" />
+                  <g clip-path="url(#kid-eye-left-clip)">
+                    <circle cx="106.2" cy="165" r="7.2" fill="#18181d" />
+                    <circle cx="107.8" cy="163.5" r="3.2" fill="#fff" />
+                    <circle cx="104.4" cy="166.8" r="1.1" fill="#fff" />
+                  </g>
+                </g>
+
+                <!-- Ojo derecho -->
+                <g>
+                  <path d="M 123.7 174 C 123.7 159, 128.7 152, 135.7 152 C 142.7 152, 147.7 159, 147.7 174 Q 135.7 168 123.7 174 Z" fill="#fff" />
+                  <g clip-path="url(#kid-eye-right-clip)">
+                    <circle cx="133.2" cy="165" r="7.2" fill="#18181d" />
+                    <circle cx="131.8" cy="162.5" r="3.2" fill="#fff" />
+                    <circle cx="135.2" cy="166.8" r="1.1" fill="#fff" />
+                  </g>
+                </g>
+              </g>
+
+              <!-- OJOS 2 -->
+              <g class="kid-eyes kid-eyes--balloon">
+                <!-- Ojo izquierdo -->
+                <g>
+                  <path d="M 91.5 174 C 91.5 159, 96.5 152, 103.5 152 C 110.5 152, 115.5 159, 115.5 174 Q 103.5 170 91.5 174 Z" fill="#fff" />
+                  <path d="M 96.8 166.8 A 8.2 8.2 0 1 1 112.6 162.8" fill="none" stroke="#fff" stroke-width="1.45" stroke-linecap="round" opacity="0.92" />
+                  <path d="M 105.8 169.4 C 105.8 169.4, 98.8 164.9, 98.8 160.1 C 98.8 157.4, 100.9 155.5, 103.2 155.5 C 104.5 155.5, 105.4 156.2, 105.8 157.1 C 106.2 156.2, 107.1 155.5, 108.4 155.5 C 110.7 155.5, 112.8 157.4, 112.8 160.1 C 112.8 164.9, 105.8 169.4, 105.8 169.4 Z" fill="#e61e43" />
+                  <path d="M 109.4 161.6 C 109.4 161.6, 107.4 160.3, 107.4 159.0 C 107.4 158.2, 108.0 157.7, 108.7 157.7 C 109.1 157.7, 109.3 157.9, 109.4 158.1 C 109.5 157.9, 109.7 157.7, 110.1 157.7 C 110.8 157.7, 111.4 158.2, 111.4 159.0 C 111.4 160.3, 109.4 161.6, 109.4 161.6 Z" fill="#fff" opacity="0.95" />
+                  <circle cx="109.4" cy="163.5" r="0.9" fill="#fff" opacity="0.9" />
+                </g>
+
+                <!-- Ojo derecho -->
+                <g>
+                  <path d="M 123.7 174 C 123.7 159, 128.7 152, 135.7 152 C 142.7 152, 147.7 159, 147.7 174 Q 135.7 170 123.7 174 Z" fill="#fff" />
+                  <path d="M 129.0 166.8 A 8.2 8.2 0 1 1 144.8 162.8" fill="none" stroke="#fff" stroke-width="1.45" stroke-linecap="round" opacity="0.92" />
+                  <path d="M 138.0 169.4 C 138.0 169.4, 131.0 164.9, 131.0 160.1 C 131.0 157.4, 133.1 155.5, 135.4 155.5 C 136.7 155.5, 137.6 156.2, 138.0 157.1 C 138.4 156.2, 139.3 155.5, 140.6 155.5 C 142.9 155.5, 145.0 157.4, 145.0 160.1 C 145.0 164.9, 138.0 169.4, 138.0 169.4 Z" fill="#e61e43" />
+                  <path d="M 141.6 161.6 C 141.6 161.6, 139.6 160.3, 139.6 159.0 C 139.6 158.2, 140.2 157.7, 140.9 157.7 C 141.3 157.7, 141.5 157.9, 141.6 158.1 C 141.7 157.9, 141.9 157.7, 142.3 157.7 C 143.0 157.7, 143.6 158.2, 143.6 159.0 C 143.6 160.3, 141.6 161.6, 141.6 161.6 Z" fill="#fff" opacity="0.95" />
+                  <circle cx="141.6" cy="163.5" r="0.9" fill="#fff" opacity="0.9" />
+                </g>
+              </g>
+
+              <!-- Ojos 3  -->
+              <g class="kid-eyes kid-eyes--popped">
+                <!-- Ojo izquierdo -->
+                <g>
+                  <circle cx="103.5" cy="164.5" r="12.5" fill="#fff" />
+                  <path d="M 104.2 156.8
+                           C 108.6 156.4, 112.4 159.5, 112.1 163.8
+                           C 111.8 167.9, 109.6 171.6, 105.4 171.8
+                           C 101.2 172.0, 97.6 169.4, 97.9 165.4
+                           C 98.2 161.4, 99.8 157.2, 104.2 156.8 Z"
+                        fill="#18181d" />
+                  <circle cx="103.4" cy="160.1" r="2.1" fill="#fff" />
+                  <circle cx="107.6" cy="164.2" r="1.1" fill="#fff" />
+                </g>
+
+                <!-- Ojo derecho -->
+                <g>
+                  <circle cx="135.7" cy="164.5" r="12.5" fill="#fff" />
+                  <path d="M 136.4 156.8
+                           C 140.8 156.4, 144.6 159.5, 144.3 163.8
+                           C 144.0 167.9, 141.8 171.6, 137.6 171.8
+                           C 133.4 172.0, 129.8 169.4, 130.1 165.4
+                           C 130.4 161.4, 132.0 157.2, 136.4 156.8 Z"
+                        fill="#18181d" />
+                  <circle cx="135.7" cy="160.1" r="2.1" fill="#fff" />
+                  <circle cx="139.9" cy="164.2" r="1.1" fill="#fff" />
+                </g>
+              </g>
+
+              <!-- FLECO -->
+              <g class="kid-hair__bangs">
+                <path class="kid-hair__bangs-main" d="M 116 107
+                       C 88 107, 69 127, 69 164
+                       C 69 176, 71 195, 73 212
+                       C 74 218, 76 218, 77 212
+                       C 80 190, 92 158, 108 139
+                       C 105 143, 100 147, 96 149
+                       C 93 151, 94 153, 97 153
+                       C 103 152, 109 150, 114 147
+                       C 120 142, 126 138, 128 135
+                       C 129 140, 121 148, 115 153
+                       C 113 155, 114 158, 117 158
+                       C 132 158, 144 150, 151 144
+                       C 150 150, 153 158, 160 196
+                       C 163 158, 163 144, 159 130
+                       C 152 114, 136 107, 116 107 Z"
+                    fill="#1f1f26"/>
+
+                <path class="kid-hair__bang-strand-l" d="M 76 132
+                         C 60 185, 72 245, 78 278
+                         L 84 297
+                         C 80 245, 81 185, 85 144 Z"
+                      fill="#1f1f26"/>
+              </g>
+
+              <!-- ==================== CEJAS ==================== -->
+              <g class="kid-brows">
+                <path class="kid-brow kid-brow--left" d="M93 148c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round"/>
+                <path class="kid-brow kid-brow--right" d="M129 148c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round"/>
+
+                <g class="worried" fill="none" stroke="#18181d" stroke-width="2" stroke-miterlimit="10">
+                  <path d="M88.2 155.8s6.4-1.6 9.5-6.9M152 156.1s-6.4-1.6-9.5-6.9" opacity=".25"/>
+                </g>
+              </g>
+
+              <!-- ==================== MEJILLAS ==================== -->
+              <g class="kid-cheeks">
+                <ellipse cx="93.2" cy="183.2" rx="9.5" ry="8.1" fill="#ec544386"/>
+                <ellipse cx="145" cy="183.2" rx="8.8" ry="8.1" fill="#ec544386"/>
+              </g>
+
+              <!-- ==================== NARIZ ==================== -->
+              <g class="kid-nose">
+                <path d="M126.5 181c0-2.1-3.2-3.7-7.1-3.6s-7 1.8-7 3.8c.1 2.1 14.2 1.9 14.1-.2z" fill="#d3bfae"/>
+              </g>
+
+              <!-- ==================== BOCA ==================== -->
+              <!-- BOCA 1 -->
+              <g class="kid-mouth kid-mouth--intro happy worried sad">
+                <path d="M 109.5 195.5 Q 119.6 202.5 129.7 195.5"
+                      fill="none"
+                      stroke="#824547"
+                      stroke-width="0.6"
+                      stroke-linecap="round"/>
+              </g>
+
+              <!-- BOCA 2 -->
+              <g class="kid-mouth kid-mouth--balloon">
+                <path d="M 108.5 196.5 Q 114.0 202.5 119.6 197.2 Q 125.2 202.5 130.7 196.5"
+                      fill="none"
+                      stroke="#824547"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"/>
+              </g>
+
+              <!-- BOCA 3 -->
+              <g class="kid-mouth kid-mouth--popped">
+                <path d="M 115.5 195.5
+                C 118.5 195.5, 119.0 198.2, 118.3 201.0
+                C 119.0 203.8, 118.5 206.5, 115.5 206.5
+                C 112.5 206.5, 112.0 203.8, 112.7 201.0
+                C 112.0 198.2, 112.5 195.5, 115.5 195.5 Z"
+                fill="#e67b7b"
+                stroke="#824547"
+                stroke-width="0.3"
+                stroke-linejoin="round" />
+              </g>
+
+              <!-- ==================== GLOBO ==================== -->
+              <g class="m-button__balloon-wrapper">
+                <g class="m-button__balloon-wrapper-inner">
+                  <!-- Piezas al reventarse el globo -->
+                  <g class="balloon-pop-pieces sad">
+                    <g class="balloonPopPiece balloonPopPiece--string">
+                      <path d="M185.2 234.9c-10.7-17-5.6-60 15.8-74.8" fill="none" stroke="#fff" stroke-miterlimit="10"/>
+                      <path class="balloonPopPiece balloonPopPiece--4" d="M142 54l7 13 8-12-3-3-5 8-4-7z" opacity=".9" fill="url(#page6BalloonGrad)" fill-opacity=".9"/>
+                      <path d="M211.2 164.9c-8.7-2-2.8-2.9-6-6.3-1 .7-2.1 4.6-2.1 4.6l-4.5-6.6s4.3.6 5.3-.1c-1.4-3.6-10.6-3.6-5.4-6.2 3.4-1.7 7.2.4 9.3 2.8 3.4 3.7 7.2 1.1 7.3 3.9.1 3.6-7.9-.4-6 2.6 2.2 3.2 6.2 6.2 2.1 5.3z" opacity=".9" fill="url(#page6BalloonGrad)" fill-opacity=".9"/>
+                      <path d="M204.6 157.9s-1.4 12.9-5.1 9.1c-3.8-3.8 5.1-9.1 5.1-9.1s-8.6 4.5-10.7.9c-2.2-3.7 10.7-.9 10.7-.9z" fill="none" stroke="#fff" stroke-miterlimit="10"/>
+                    </g>
+                    <path class="balloonPopPiece balloonPopPiece--1" d="M231.2 73.3c-1.8-9.7 4.1-8.5-2.5-12.1-4.2-2.3-9.9-3.8-15-8.6-5.4-5.2 7-6 2.1-12.2-4.9-6.3-10.4 2.5-13-2.9-4.2-8.8-23.3-13.4-15.9-13.4 10.4 0 20 3.4 28 9.4 4.4 3.3 5.9 15.4 10.4 20.1 3.3 3.5 10.1-.8 11.7 3.4 2.8 7.2-4.3 24.9-5.8 16.3z" opacity=".9" fill="url(#page6BalloonGrad)" fill-opacity=".9"/>
+                    <path class="balloonPopPiece balloonPopPiece--2" d="M155.9 89.4c1.6 8.2-12.2-8.8-11.4-15.6.5-4.4 4.2 3.8 9.3-1 3-2.8-4.9-6.8-1.9-11.1 4.1-5.7 9.6.3 11.8 2.7 1.6 1.7 9.7-5.1 11.1 2.7 1 5.7-9.4-.4-11.6 2.7-1.9 2.5 1.8 4.1-.3 6.4-3.6 3.8-9.1 2.5-7 13.2z" opacity=".9" fill="url(#page6BalloonGrad)" fill-opacity=".9"/>
+                    <path class="balloonPopPiece balloonPopPiece--3" d="M226.2 102.7c8.1 2-7.3 1.6-3.3 7.3 2.5 3.7 2.5 8.3-.8 7.9-2.3-.2-3.9 10.3-10.1 5.3-4.5-3.7 7.3-5.9 6.9-9.8-.3-3.1-4.1-1.9-4-5 .1-5 6.3-6.9 11.3-5.7z" opacity=".9" fill="url(#page6BalloonGrad)" fill-opacity=".9"/>
+                  </g>
+
+                  <path class="happy worried balloon-string--straight" fill="none" stroke="#fff" stroke-miterlimit="10" d="M185.2 234.9l1.1-80.9"/>
+
+                  <mask id="page6BalloonPopMask">
+                    <rect x="0" y="0" width="100%" height="100%" fill="white"/>
+                    <circle class="balloonPopMask" fill="black" cx="188" cy="86" r="72" />
+                  </mask>
+
+                  <g class="target" id="page6BalloonTarget" mask="url(#page6BalloonPopMask)">
+                    <path d="M237 81.4c0 32-34.3 69.1-49.6 71.7 0 1.2 2.6 4.3 2.6 4.3h-8s2.9-3.2 2.9-4.4c-15.4-3.6-48-40.5-48-71.6 0-33.1 22.4-57.3 50-57.3S237 48.3 237 81.4z" opacity=".9" fill="url(#page6BalloonGrad)" fill-opacity=".9"/>
+                    <path d="M202.4 36.7s21.9 8.7 27.1 27.8c5.4 19.9-4.1 33.1-4.1 33.1s2.3-6 .4-24c-2.4-21.9-23.4-36.9-23.4-36.9z" fill="#fff"/>
+                  </g>
+
+                  <path class="happy worried balloon-knot--straight" d="M186.5 153.2s9.9 8.4 4.7 9.3c-5.3 1-4.7-9.3-4.7-9.3s-1.1 9.6-5.2 9.4c-4.3-.3 5.2-9.4 5.2-9.4z" fill="none" stroke="#fff" stroke-miterlimit="10"/>
+                </g>
+              </g>
+
+              <!-- POSE 2: Mano derecha sosteniendo la cuerda del globo -->
+              <g class="kid-arm-pose kid-arm-pose--balloon">
+                <path d="M193.8 240.8c1.5 6.3-.6 14.9-5.7 16.2-5.1 1.3-10.6-1.5-12.1-7.8s2.6-15.2 7.8-14.5c5.4.7 9.2 2.7 10 6.1z" fill="#f8d9be"/>
+              </g>
+            </g>
+          </svg>
+        </button>
+
+        <span class="page6-comic-pop" id="page6ComicPop" hidden aria-live="polite">¡Pum!</span>
+      </div>
+    </div>
+    </div>
+    </article>
+    
+    <!-- PÁGINA 7 -->
+     
+    <article class="page page--7" data-page="7" data-requires-interaction="true" aria-hidden="true" hidden>
+      
+      <div class="page__content text-center">
+        <p class="story__text mb-3" id="page7StoryText">
+          <span class="page7-line page7-line--1 is-visible">
+            ¡Ups! ¿Te asustaste mi amor? Yo también me asusté.
+          </span>
+          <span class="page7-line page7-line--2">
+            <br>Buuuu, pero ya no tenemos mi globito amor; me lo rompiste tú, buuuu, ¡qué malo eres!
+          </span>
+          <span class="page7-line page7-line--3">
+            <br>¡Qué lindo eres! Uyyy, gracias por tocarme con tu lindo dedito, ya me siento mejor mi amor.
+          </span>
+        </p>
+
+    <div class="story__slot" data-slot="page-7">
+      <div class="kid-comfort-stage is-intro" id="page7ComfortStage" data-step="intro">
+        <button type="button" class="kid-comfort-btn" id="page7GirlBtn" aria-label="Toca a la niña">
+          <!-- Destello universal -->
+          <span class="cuento-destello cuento-destello--page7" aria-hidden="true"></span>
+
+          <svg class="m-button__kid page7-kid-svg" viewBox="0 0 300 300" aria-hidden="true">
+            <g class="page7-kid-anchor" transform="translate(34, 0)">
+              <!-- Corazones flotantes al ponerse feliz tras la caricia -->
+              <g class="page7-hearts" fill="#ff4d6d" transform="translate(0, -14)">
+                <path class="p7-heart p7-heart--1" d="M102 98c0-5 7.5-5 7.5 0 0 5-7.5 9.5-7.5 9.5s-7.5-4.5-7.5-9.5c0-5 7.5-5 7.5 0z"/>
+                <path class="p7-heart p7-heart--2" d="M136 86c0-6 9-6 9 0 0 6-9 11.5-9 11.5s-9-5.5-9-11.5c0-6 9-6 9 0z"/>
+                <path class="p7-heart p7-heart--3" d="M164 104c0-4.5 6.8-4.5 6.8 0 0 4.5-6.8 8.2-6.8 8.2s-6.8-3.7-6.8-8.2c0-4.5 6.8-4.5 6.8 0z"/>
+              </g>
+
+              <g class="m-button__kid-wrapper">
+                <!-- Cabello largo -->
+                <g class="kid-hair">
+                  <path class="kid-hair__back" d="M 76 131 c -10 34 -21 82 -5 135 2 38 6 33 12 40 h 74 c 8 -16 9 -27 11 -8 6 -53 5 -101 -5 -135 -10 -28 -34 -40 -46 -40 s -36 12 -46 40 z" fill="#18181d"/>
+                  <path class="kid-hair__side-l" d="M 74 135 c -8 32 -9 76 -4 122 2 18 6 32 10 42 l 12 -3 c -5 -14 -8 -32 -9 -54 -2 -36 3 -72 9 -96 l -18 -11 z" fill="#1f1f26"/>
+                  <path class="kid-hair__side-r" d="M 159 135 c 8 32 9 76 4 122-2 18-6 32-10 42l-12-3c5-14 8-32 9-54 2-36-3-72-9-96l18-11z" fill="#1f1f26"/>
+                </g>
+
+                <!-- Camisa y cuello -->
+                <path class="kid-shirt" d="M 68 268 A 48 45 0 0 1 164 268 Z" fill="#fd4045"/>
+                <path d="M128 228.2c0 4.5-6.7 5.7-12.2 5.7s-12.2-1.6-12.2-5.7v-20.6H128v20.6z" fill="#f8d9be"/>
+                <path d="M128 221.1s-6.7 1.6-12.2 1.6-12.2-1.5-12.2-1.5v-24.8H128v24.7z" fill="#e8c3a3"/>
+
+                <!-- Cabeza y orejas -->
+                <path class="kid-skin" d="M159.7 160.3c0 33.5-12.2 60.5-40.4 60.5-27.7 0-50-27.1-50-60.7s28.1-36.4 46.4-36.4c23.9-.1 44 3 44 36.6z" fill="#f8d9be"/>
+                <g class="kid-ears">
+                  <ellipse cx="70.5" cy="168" rx="6.5" ry="10" fill="#f8d9be"/>
+                  <ellipse cx="159.5" cy="168" rx="6.5" ry="10" fill="#f8d9be"/>
+                </g>
+
+                <!-- Ojos: sonrisa inicial / puchero / feliz -->
+                <defs>
+                  <clipPath id="kidSmileInitLeftClip">
+                    <path d="M 91.4 176.4 C 91.4 124, 96.4 150, 103.4 150 C 110.4 150, 115.4 154, 120.4 176.4 Q 103.4 156 81.4 176.4 Z" />
+                  </clipPath>
+                  <clipPath id="kidSmileInitRightClip">
+                    <path d="M 123.7 176.5 C 123.7 154, 128.7 150, 135.7 150 C 142.7 150, 147.7 154, 160.7 176.5 Q 135.7 156 117.7 176.5 Z" />
+                  </clipPath>
+                </defs>
+
+                <g class="kid-eyes kid-eyes--smile-init">
+                  <g class="kid-eye-group kid-eye-group--left" clip-path="url(#kidSmileInitLeftClip)">
+                    <g class="kid-eye-inner">
+                      <circle cx="103.4" cy="161.5" r="12" fill="#fff" />
+                      <circle cx="103.4" cy="161.5" r="6.5" fill="#18181d" />
+                      <circle cx="106.0" cy="159.6" r="2.2" fill="#fff" />
+                      <circle cx="101.2" cy="163.8" r="1.1" fill="#fff" />
+                    </g>
+                  </g>
+
+                  <g class="kid-eye-group kid-eye-group--right" clip-path="url(#kidSmileInitRightClip)">
+                    <g class="kid-eye-inner kid-eye-inner--right">
+                      <circle cx="135.7" cy="161.6" r="12" fill="#fff" />
+                      <circle cx="135.7" cy="161.6" r="6.5" fill="#18181d" />
+                      <circle cx="133.3" cy="159.7" r="2.2" fill="#fff" />
+                      <circle cx="137.5" cy="163.9" r="1.1" fill="#fff" />
+                    </g>
+                  </g>
+                </g>
+
+                <g class="kid-eyes kid-eyes--pout" transform="translate(0, 6)">
+                  <g class="kid-eye-group kid-eye-group--left">
+                    <g class="kid-eye-inner">
+                      <path d="M 94.5 161.5 Q 103.4 166.5 112.3 161.5" fill="none" stroke="#18181d" stroke-width="1.6" stroke-linecap="round" />
+                      <path class="kid-tear" d="M 97.5 165.5 C 97.5 165.5, 93.2 173.5, 93.2 177.2 C 93.2 179.8, 95.1 181.8, 97.5 181.8 C 99.9 181.8, 101.8 179.8, 101.8 177.2 C 101.8 173.5, 97.5 165.5, 97.5 165.5 Z" fill="#7ec8f2" stroke="#5c9ec9" stroke-width="0.9" />
+                    </g>
+                  </g>
+
+                  <g class="kid-eye-group kid-eye-group--right">
+                    <g class="kid-eye-inner kid-eye-inner--right">
+                      <path d="M 126.8 161.5 Q 135.7 166.5 144.6 161.5" fill="none" stroke="#18181d" stroke-width="1.6" stroke-linecap="round" />
+                      <path class="kid-tear" d="M 141.5 165.5 C 141.5 165.5, 137.2 173.5, 137.2 177.2 C 137.2 179.8, 139.1 181.8, 141.5 181.8 C 143.9 181.8, 145.8 179.8, 145.8 177.2 C 145.8 173.5, 141.5 165.5, 141.5 165.5 Z" fill="#7ec8f2" stroke="#5c9ec9" stroke-width="0.9" />
+                    </g>
+                  </g>
+                </g>
+
+                <g class="kid-eyes kid-eyes--happy">
+                  <path d="M93 166 Q103.5 155 114 166" fill="none" stroke="#18181d" stroke-width="1.6" stroke-linecap="round"/>
+                  <path d="M125 166 Q135.5 155 146 166" fill="none" stroke="#18181d" stroke-width="1.6" stroke-linecap="round"/>
+                </g>
+
+                <!-- Fleco -->
+                <g class="kid-hair__bangs">
+                  <path class="kid-hair__bangs-main" d="M 116 107 C 88 107, 69 127, 69 164 C 69 176, 71 195, 73 212 C 74 218, 76 218, 77 212 C 80 190, 92 158, 108 139 C 105 143, 100 147, 96 149 C 93 151, 94 153, 97 153 C 103 152, 109 150, 114 147 C 120 142, 126 138, 128 135 C 129 140, 121 148, 115 153 C 113 155, 114 158, 117 158 C 132 158, 144 150, 151 144 C 150 150, 153 158, 160 196 C 163 158, 163 144, 159 130 C 152 114, 136 107, 116 107 Z" fill="#1f1f26"/>
+                  <path class="kid-hair__bang-strand-l" d="M 76 132 C 60 185, 72 245, 78 278 L 84 297 C 80 245, 81 185, 85 144 Z" fill="#1f1f26"/>
+                </g>
+
+                <!-- Cejas -->
+                <g class="kid-brows kid-brows--smile-init">
+                  <path d="M92 148c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round"/>
+                  <path d="M129 148c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round"/>
+                </g>
+                <g class="kid-brows kid-brows--pout">
+                  <path d="M92 145c4 3 10 3 14 1" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round"/>
+                  <path d="M129 146c4 2 10 2 14-1" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round"/>
+                </g>
+                <g class="kid-brows kid-brows--happy">
+                  <path d="M92 147c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round"/>
+                  <path d="M129 147c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round"/>
+                </g>
+
+                <!-- Mejillas y nariz -->
+                <g class="kid-cheeks">
+                  <ellipse cx="93.2" cy="178.2" rx="9.5" ry="8.1" fill="#ec544386"/>
+                  <ellipse cx="145" cy="178.2" rx="9.8" ry="8.1" fill="#ec544386"/>
+                </g>
+                <path d="M126.5 181c0-2.1-3.2-3.7-7.1-3.6s-7 1.8-7 3.8c.1 2.1 14.2 1.9 14.1-.2z" fill="#d3bfae"/>
+
+                <!-- Boca -->
+                <g class="kid-mouth kid-mouth--smile-init">
+                  <path d="M 107.5 196.5 Q 119.6 207.5 131.7 196.5" fill="none" stroke="#824547" stroke-width="1.2" stroke-linecap="round"/>
+                </g>
+                <g class="kid-mouth kid-mouth--pout">
+                  <path d="M 111.5 204 Q 119.6 196.5 127.7 204" fill="none" stroke="#824547" stroke-width="1.5" stroke-linecap="round"/>
+                </g>
+                <g class="kid-mouth kid-mouth--happy">
+                  <path d="M 108.5 196.5 Q 114.0 202.5 119.6 197.2 Q 125.2 202.5 130.7 196.5"
+                        fill="none"
+                        stroke="#824547"
+                        stroke-width="1"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+        </button>
+      </div>
+    </div>
+    </div>
+    </article>
+    
+    <!-- PÁGINA 8 -->
+     
+    <article class="page page--8" data-page="8" data-requires-interaction="true" aria-hidden="true" hidden>
+      <div class="page__content text-center">
+        <p class="story__text mb-3" id="page8IntroText">
+          <span class="page8-line page8-line--1 is-visible" data-page8-step="1">
+            Amor, pero no te preocupes por el globito, ¿sabes por qué?...
+          </span> <br>
+          <span class="page8-line page8-line--2" data-page8-step="2">
+            Porque podemos seguir buscando juntos tu lindo regalo Uyyyy.<br>
+            Pero antes, ¿puedes ayudarme a recoger los trocitos del globito mi amor? Sí, dime que sí...
+          </span>
+        </p>
+
+      <span class="cuento-destello cuento-destello--page8 cuento-destello--page8-line1" aria-hidden="true"></span>
+      <span class="cuento-destello cuento-destello--page8 cuento-destello--page8-line2" aria-hidden="true"></span>
+    </p>
+
+    <button type="button" class="page8-snow-btn mb-3" id="page8HelpBtn" hidden>
+      <span class="page8-snow-cap" aria-hidden="true"></span>
+      <span class="page8-snow-btn__label">Sí quiero ayudar🎄</span>
+    </button>
+
+    <!-- canasta navideña -->
+    <div class="page8-pieces-area" id="page8PiecesArea" hidden>
+      <div class="page8-stage" id="page8Stage">
+        <!-- confeti -->
+        <div class="page8-confetti" id="page8Confetti" aria-hidden="true"></div>
+
+        <svg class="page8-pieces-svg" id="page8Svg" viewBox="0 0 300 220" aria-label="Trocitos del globo y canasta navideña">
+          <defs>
+            <radialGradient id="page8BalloonGrad" cx="186.95" cy="-179.25" r="58.2334" fx="218.4946" fy="-209.7223" gradientTransform="matrix(1 0 0 1 0 270)" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#ff8080"/>
+              <stop offset="1" stop-color="#d12a2a"/>
+            </radialGradient>
+            <linearGradient id="page8BasketGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#d49b6a"/>
+              <stop offset="1" stop-color="#9e673b"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Trozos flotantes -->
+          <g class="p8-piece p8-piece--1" role="button" tabindex="0" data-piece="1" aria-label="Recoger trozo 1">
+            <g class="p8-piece__drift">
+              <path d="M72 58c-1.8-9.7 4.1-8.5-2.5-12.1-4.2-2.3-9.9-3.8-15-8.6-5.4-5.2 7-6 2.1-12.2-4.9-6.3-10.4 2.5-13-2.9-4.2-8.8-23.3-13.4-15.9-13.4 10.4 0 20 3.4 28 9.4 4.4 3.3 5.9 15.4 10.4 20.1 3.3 3.5 10.1-.8 11.7 3.4 2.8 7.2-4.3 24.9-5.8 16.3z" opacity=".94" fill="url(#page8BalloonGrad)"/>
+            </g>
+          </g>
+
+          <g class="p8-piece p8-piece--2" role="button" tabindex="0" data-piece="2" aria-label="Recoger trozo 2">
+            <g class="p8-piece__drift">
+              <path d="M155.9 89.4c1.6 8.2-12.2-8.8-11.4-15.6.5-4.4 4.2 3.8 9.3-1 3-2.8-4.9-6.8-1.9-11.1 4.1-5.7 9.6.3 11.8 2.7 1.6 1.7 9.7-5.1 11.1 2.7 1 5.7-9.4-.4-11.6 2.7-1.9 2.5 1.8 4.1-.3 6.4-3.6 3.8-9.1 2.5-7 13.2z" opacity=".94" fill="url(#page8BalloonGrad)"/>
+            </g>
+          </g>
+
+          <g class="p8-piece p8-piece--3" role="button" tabindex="0" data-piece="3" aria-label="Recoger trozo 3">
+            <g class="p8-piece__drift">
+              <path d="M236 74c8.1 2-7.3 1.6-3.3 7.3 2.5 3.7 2.5 8.3-.8 7.9-2.3-.2-3.9 10.3-10.1 5.3-4.5-3.7 7.3-5.9 6.9-9.8-.3-3.1-4.1-1.9-4-5 .1-5 6.3-6.9 11.3-5.7z" opacity=".94" fill="url(#page8BalloonGrad)"/>
+            </g>
+          </g>
+          <g class="p8-piece p8-piece--4" role="button" tabindex="0" data-piece="4" aria-label="Recoger trozo en forma de V">
+            <g class="p8-piece__drift">
+              <path d="M44 108l7 13 8-12-3-3-5 8-4-7z" opacity=".94" fill="url(#page8BalloonGrad)"/>
+            </g>
+          </g>
+
+          <ellipse class="p8-basket-catch" id="page8BasketCatch" cx="150" cy="160" rx="28" ry="8" fill="none" stroke="#ffd166" stroke-width="2.5" opacity="0"/>
+
+          <!-- Canasta navideña  -->
+          <g class="p8-basket" id="page8Basket" transform="translate(150, 174) scale(1.24)">
+            <!-- Asa -->
+            <path d="M -32 -14 C -32 -42, 32 -42, 32 -14" fill="none" stroke="#b97a48" stroke-width="5" stroke-linecap="round"/>
+            <!-- Nieve sobre el borde -->
+            <path d="M -42 -14 C -34 -22, -18 -22, -8 -16 C 0 -23, 14 -23, 24 -16 C 32 -21, 39 -18, 42 -14 Z" fill="#ffffff"/>
+            <!-- Cuerpo de la canasta -->
+            <path d="M -44 -14 L 44 -14 L 34 26 C 32 32, 26 35, 20 35 L -20 35 C -26 35, -32 32, -34 26 Z" fill="url(#page8BasketGrad)" stroke="#7b4c28" stroke-width="1.5"/>
+            <!-- Tejido -->
+            <path d="M -39 -2 L 39 -2 M -37 11 L 37 11 M -34 23 L 34 23" stroke="#7b4c28" stroke-width="1.2" opacity="0.55"/>
+            <!-- Listón rojo navideño -->
+            <rect x="-41" y="-15" width="82" height="7" rx="3" fill="#e63946"/>
+            <circle cx="0" cy="-11.5" r="5" fill="#ffd166" stroke="#c1121f" stroke-width="1"/>
+          </g>
+        </svg>
+
+        <p class="page8-counter mt-1 mb-0" id="page8Counter">
+          Toca los trocitos para llevarlos a la canasta (0 / 4)
+        </p>
+      </div>
+    </div>
+
+    <!-- Texto final -->
+    <div class="page8-after-cleanup" id="page8AfterCleanup" hidden>
+      <p class="story__text mt-3">
+        ¡Gracias por ayudarme amor! <br> Entonces, ahora sí, veamos qué otro regalo podemos encontrar por ahí, mi amor.
+      </p>
+      <div class="story__slot" data-slot="page-8"></div>
+    </div>
+    </div>
+    </article>
+    
+    <!-- PÁGINA 9 -->
+     
+    <article class="page page--9" data-page="9" data-requires-interaction="true">
+      <div class="page__content">
+        <p class="story__text page9-copy">
+          <span class="page9-line page9-line--1 is-visible">¡Uyyyyyy! Ya sé mi amor, ¿qué tal un heladito?</span>
+          <span class="page9-line page9-line--2"> <br> ¡Tarán!</span>
+          <span class="page9-line page9-line--3"> <br> Aunque con este frío se te antoja mi heladito, ¿verdad? Pero no te lo vayas a comer: no, no, no amor...</span>
+        </p>
+
+    <div class="story__slot page9-slot" data-slot="page-9">
+      <div class="page9-stage is-expr-smile" id="page9Stage">
+        <span class="cuento-destello cuento-destello--page9-intro" aria-hidden="true"></span>
+
+        <div class="page9-scene" id="page9Scene" hidden>
+          <svg
+            class="page9-svg"
+            id="page9Svg"
+            viewBox="0 0 300 300"
+            role="img"
+            aria-label="M sosteniendo un helado de varias capas"
+          >
+            <defs>
+              <clipPath id="p9-eye-left-clip">
+                <path d="M 91.5 174 C 91.5 159, 96.5 152, 103.5 152 C 110.5 152, 115.5 159, 115.5 174 Q 103.5 168 91.5 174 Z" />
+              </clipPath>
+              <clipPath id="p9-eye-right-clip">
+                <path d="M 123.7 174 C 123.7 159, 128.7 152, 135.7 152 C 142.7 152, 147.7 159, 147.7 174 Q 135.7 168 123.7 174 Z" />
+              </clipPath>
+              <clipPath id="p9-cone-clip">
+                <path d="M 164 195 L 208 192 L 197 256 C 195.5 265 190 265 187.5 256 Z" />
+              </clipPath>
+              <clipPath id="p9-ref-cone-clip">
+                <path d="M 83.6 197.1l38.9-3.4s-7 62.8-7.8 69.9c-1.5 12.1-7 10.5-9.5.8-2-7.2-21.6-67.3-21.6-67.3z"/>
+              </clipPath>
+            </defs>
+
+            <g class="p9-kid" id="p9Kid">
+              <!-- Pelo largo -->
+              <g class="kid-hair">
+                <path class="kid-hair__back" d="M 76 152 c -10 34 -21 82 -5 135 2 38 6 33 12 40 h 74 c 8 -16 9 -27 11 -8 6 -53 5 -101 -5 -135 -10 -28 -34 -40 -46 -40 s -36 12 -46 40 z" fill="#18181d"/>
+                <path class="kid-hair__side-l" d="M 74 135 c -8 32 -9 76 -4 122 2 18 6 32 10 42 l 12 -3 c -5 -14 -8 -32 -9 -54 -2 -36 3 -72 9 -96 l -18 -11 z" fill="#1f1f26"/>
+                <path class="kid-hair__side-r" d="M 159 135 c 8 32 9 76 4 122-2 18-6 32-10 42l-12-3c5-14 8-32 9-54 2-36-3-72-9-96l18-11z" fill="#1f1f26"/>
+              </g>
+
+              <!-- Brazo derecho sosteniendo el helado -->
+              <g class="kid-arm-pose kid-arm-pose--balloon">
+                <path d="M 162.3 241.3s7.1 5.4 10.1 7.4c1 .7 6.1-6.3 6.1-6.3l11.8 12.8s-13.5 8.5-14.7 9.3c-3.6 2.5-13-2.1-17.5-4.1-4.4-2-4.8-7-4.8-7l5-10 4-2.1z" fill="#e8c3a3"/>
+              </g>
+
+              <!-- Camisa rojita -->
+              <path class="kid-shirt" d="M 81.4 254.9H70.9c0-19.4 16.3-29.2 25.6-30.4h37.4c16.1 0 32.4 17.7 33.3 19.2-2 1.7-9.1 13-8.2 17.7.1.5-11.2-1.3-12-1.8-.7 1.2 1.1 41.6 1.1 41.6l-66.4-1.1-.3-45.2z" fill="#fd4045"/>
+
+              <!-- Manga izquierda y cuello -->
+              <path d="M 73.7 254.9h12l4.1 46-11.5.1c-.1.1-4.2-32.4-4.6-46.1M128 228.2c0 4.5-6.7 5.7-12.2 5.7s-12.2-1.6-12.2-5.7v-20.6H128v20.6z" fill="#f8d9be"/>
+              <path d="M 128 221.1s-6.7 1.6-12.2 1.6-12.2-1.5-12.2-1.5v-24.8H128v24.7z" fill="#e8c3a3"/>
+
+              <!-- Mano izquierda -->
+              <g class="kid-hand kid-hand--left">
+                <path d="M 78.5 300.5c-1.8 4.2.4 9.2 4.6 10.8 4 1.5 8.8-.5 10.7-4.3 1.7-3.4.6-7.6-2.4-9.7-2.7-1.9-6.6-1.6-9.3.6" fill="#f8d9be"/>
+              </g>
+
+              <!-- Oreja derecha -->
+              <path d="M 152.5 178.8c4.5 1.6 10.8-4.7 11.2-11.2.4-6.6-3.7-12.2-9.7-12.5.2 7.8-.2 16.1-1.5 23.7z" fill="#f8d9be"/>
+
+              <!-- Cabeza -->
+              <path class="kid-skin" d="M 159.7 160.3c0 33.5-12.2 60.5-40.4 60.5-27.7 0-50-27.1-50-60.7s28.1-36.4 46.4-36.4c23.9-.1 44 3 44 36.6z" fill="#f8d9be"/>
+
+              <!-- Orejas -->
+              <g class="kid-ears">
+                <ellipse class="kid-ear kid-ear--left" cx="70.5" cy="168" rx="6.5" ry="10" fill="#f8d9be"/>
+                <ellipse class="kid-ear kid-ear--right" cx="159.5" cy="168" rx="6.5" ry="10" fill="#f8d9be"/>
+              </g>
+
+              <!-- Ojos  -->
+              <g class="kid-eyes kid-eyes--intro">
+                <g>
+                  <path d="M 91.5 174 C 91.5 159, 96.5 152, 103.5 152 C 110.5 152, 115.5 159, 115.5 174 Q 103.5 168 91.5 174 Z" fill="#fff"/>
+                  <g clip-path="url(#p9-eye-left-clip)">
+                    <circle cx="106.2" cy="165" r="7.2" fill="#18181d"/>
+                    <circle cx="107.8" cy="163.5" r="3.2" fill="#fff"/>
+                    <circle cx="104.4" cy="166.8" r="1.1" fill="#fff"/>
+                  </g>
+                </g>
+                <g>
+                  <path d="M 123.7 174 C 123.7 159, 128.7 152, 135.7 152 C 142.7 152, 147.7 159, 147.7 174 Q 135.7 168 123.7 174 Z" fill="#fff"/>
+                  <g clip-path="url(#p9-eye-right-clip)">
+                    <circle cx="133.2" cy="165" r="7.2" fill="#18181d"/>
+                    <circle cx="131.8" cy="162.5" r="3.2" fill="#fff"/>
+                    <circle cx="135.2" cy="166.8" r="1.1" fill="#fff"/>
+                  </g>
+                </g>
+              </g>
+
+              <!-- Fleco -->
+              <g class="kid-hair__bangs">
+                <path class="kid-hair__bangs-main" d="M 116 107
+                       C 88 107, 69 127, 69 164
+                       C 69 176, 71 195, 73 212
+                       C 74 218, 76 218, 77 212
+                       C 80 190, 92 158, 108 139
+                       C 105 143, 100 147, 96 149
+                       C 93 151, 94 153, 97 153
+                       C 103 152, 109 150, 114 147
+                       C 120 142, 126 138, 128 135
+                       C 129 140, 121 148, 115 153
+                       C 113 155, 114 158, 117 158
+                       C 132 158, 144 150, 151 144
+                       C 150 150, 153 158, 160 196
+                       C 163 158, 163 144, 159 130
+                       C 152 114, 136 107, 116 107 Z"
+                      fill="#1f1f26"/>
+                <path class="kid-hair__bang-strand-l" d="M 76 132
+                         C 60 185, 72 245, 78 278
+                         L 84 297
+                         C 80 245, 81 185, 85 144 Z"
+                      fill="#1f1f26"/>
+              </g>
+
+              <!-- Cejas -->
+              <g class="kid-brows">
+                <path class="kid-brow kid-brow--left" d="M 93 148c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round"/>
+                <path class="kid-brow kid-brow--right" d="M 129 148c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round"/>
+                <g class="p9-brows-sad" opacity="0">
+                  <path d="M 92 153 Q 100 147 109 151" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round"/>
+                  <path d="M 146 153 Q 138 147 129 151" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round"/>
+                </g>
+              </g>
+
+              <!-- Mejillas -->
+              <g class="kid-cheeks">
+                <ellipse cx="93.2" cy="183.2" rx="9.5" ry="8.1" fill="#ec544386"/>
+                <ellipse cx="145" cy="183.2" rx="8.8" ry="8.1" fill="#ec544386"/>
+              </g>
+
+              <!-- Nariz -->
+              <g class="kid-nose">
+                <path d="M 126.5 181c0-2.1-3.2-3.7-7.1-3.6s-7 1.8-7 3.8c.1 2.1 14.2 1.9 14.1-.2z" fill="#d3bfae"/>
+              </g>
+
+              <!-- Boca 1: sonrisa suave -->
+              <g class="p9-mouth p9-mouth--smile">
+                <path d="M 109.5 195.5 Q 119.6 202.5 129.7 195.5"
+                      fill="none"
+                      stroke="#824547"
+                      stroke-width="2.2"
+                      stroke-linecap="round"/>
+              </g>
+
+              <!-- Boca 2: sorpresa / abierta fija -->
+              <g class="p9-mouth p9-mouth--surprised" opacity="0">
+                <path d="M 115.5 195.5
+                         C 118.5 195.5, 119.0 198.2, 118.3 201.0
+                         C 119.0 203.8, 118.5 206.5, 115.5 206.5
+                         C 112.5 206.5, 112.0 203.8, 112.7 201.0
+                         C 112.0 198.2, 112.5 195.5, 115.5 195.5 Z"
+                      fill="#e67b7b"
+                      stroke="#824547"
+                      stroke-width="0.9"
+                      stroke-linejoin="round"/>
+              </g>
+
+              <!-- Boca 3: triste -->
+              <g class="p9-mouth p9-mouth--sad" opacity="0">
+                <path d="M 110 202 Q 119.6 194.5 129.2 202"
+                      fill="none"
+                      stroke="#824547"
+                      stroke-width="2.3"
+                      stroke-linecap="round"/>
+              </g>
+
+              <!-- Boca 4: triste tierna (puchero) -->
+              <g class="p9-mouth p9-mouth--tender" opacity="0">
+                <path d="M 111.5 201.5 Q 115.5 196.5 119.6 200.5 Q 123.7 196.5 127.7 201.5"
+                      fill="none"
+                      stroke="#824547"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"/>
+                <ellipse cx="119.6" cy="204.5" rx="3.2" ry="2.2" fill="#f37879" opacity="0.85"/>
+              </g>
+
+              <!-- Boca 5: "mmm" (labios apretados en línea recta) -->
+              <g class="p9-mouth p9-mouth--mmm" opacity="0">
+                <line
+                  x1="112"
+                  y1="199"
+                  x2="127.2"
+                  y2="199"
+                  stroke="#824547"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                />
+              </g>
+            
+           <!--  HELADO POR CAPAS  -->
+            <g class="p9-icecream" id="p9IceCream" role="button" tabindex="0" aria-label="Dar una mordida al helado">
+              <g transform="translate(104, 48) scale(0.74)">
+                <!-- Capa 5: Conito -->
+                <g class="p9-bite-layer icecreamPieces icecreamPieces--cone" data-bite="5">
+                  <path d="M 83.6 197.1l38.9-3.4s-7 62.8-7.8 69.9c-1.5 12.1-7 10.5-9.5.8-2-7.2-21.6-67.3-21.6-67.3z" fill="#e2af4a"/>
+                  <path d="M 114.3 194.5c2.8-.2 8.2-.7 8.2-.7s-7 62.8-7.8 69.9c-1.5 12.1-7 10.5-9.5.8-.3-1.2-2.2-7.2-2.2-7.2s7.4 17.7 9.5 5.9c1.9-11.5 2.8-46.7 1.8-68.7z" fill="#c68d2a"/>
+                  <path d="M 96.6 193.7c-2.9 6.8-23.1 28.2-23.1 28.2m7.3 5s25.1-27 27.9-33.8m-22.9 42s31.4-35.5 34.2-42.3m-28.2 48.9s31.4-35.5 34.2-42.3m-30.3 51.5s31.4-35.5 34.2-42.3M99.6 260s31.4-35.5 34.2-42.3m-30.3 51.4s31.4-35.5 34.2-42.3m-27.1-35.7c4 6.2 27.6 23.8 27.6 23.8m-39.7-22.3c4 6.2 33.3 28.5 33.3 28.5m-44.5-26.9c4 6.2 41 35.7 41 35.7m-45.7-28c4 6.2 41 35.7 41 35.7m-43.3-26.1c4 6.2 41 35.7 41 35.7m-43.3-26c4 6.2 41 35.7 41 35.7m-43.3-26.1c4 6.2 41 35.7 41 35.7" clip-path="url(#p9-ref-cone-clip)" fill="#a8701e"/>
+                </g>
+
+                <!-- Capa 4: Chocolate  -->
+                <g class="p9-bite-layer icecreamPieces icecreamPieces--bottom" data-bite="4">
+                  <path class="drip drip--slow" d="M 104.5 197c-3.5 1.6.3 10.2-4.5 11.2s-3.7-9.9-5.4-11.1c-.7.6 1.8-4.7 4.5-5 3.5-.5 7.4 3.9 5.4 4.9z" fill="#513510"/>
+                  <path class="drip" d="M 122.3 196.9c-4.7-.5-2.5 13.2-6.5 13.2s-1.7-9.1-3.6-12.1c-1-1.7-2.2-2.3-3.5-2.3 3.2-1.1 5.4-1.8 8.5-1.6 2.8.3 5.1 2.8 5.1 2.8z" fill="#3f270a"/>
+                  <path d="M 138 188.3c.2 5.2-8 9.4-15.7 8.6-4.7-.5-8.2 4.2-10.2 1.2-1.9-3-4.1-2.8-7.6-1.1-3.5 1.6-2 2.4-5 2.9-3.4.5-3.2-1.6-4.9-2.7-1.6 1.3-5.6 2.6-7.8 2.7-2.2.1-4.3-.6-6-1.8-1.6 1.3-3.6 2.2-5.8 2.3-5.3.2-9.8-3.9-10.1-9.1-.2-3.7 1.9-7 5-8.7-.7-1.9-1.1-4.1-1.2-6.5-.8-18.5 13.6-34.1 32.1-34.9 18.5-.8 32.8 12 33.6 30.5.1 2.4-.3 5.8-.6 7.7 3.4 1.1 4 5 4.2 8.9z" fill="#513510"/>
+                  <path d="M 138 188.3c.2 5.2-8 9.4-15.7 8.6-4.7-.5-4.3 4.2-6.5 4.2-1.7 0-2-.4-3.6-3.1-1-1.7-2.2-2.3-3.5-2.3 27.3-6.3 19.4-33.5 18.9-43.3 4.1 5.1 6.5 11.6 6.9 19 .1 2.4-.3 5.8-.6 7.7 3.3 1.4 3.9 5.3 4.1 9.2z" fill="#3f270a"/>
+                  <path d="M 84.1 187.9c.1.8-1.4 2-2.7 1.3-1.3-.7 0-2.6 0-2.6.9-.4 2.6.5 2.7 1.3zm5.9-16s2-1.2 1.1-2.4-2.8-.8-3 0c-.3.8.8 2.4 1.9 2.4zm19.4-7.5s1.2 2.1 2.3 1.1.8-2.8 0-3.1c-.8-.3-2.3.9-2.3 2zm-10.3 21.9s1.2 2.1 2.3 1.1.8-2.8 0-3.1c-.7-.3-2.2.9-2.3 2zm22.5-8.4s1.2 2.1 2.3 1.1.8-2.8 0-3.1c-.7-.2-2.2.9-2.3 2z" fill="#a8701e"/>
+                </g>
+
+                <!-- Capa 3: Fresa  -->
+                <g class="p9-bite-layer icecreamPieces icecreamPieces--middle" data-bite="3">
+                  <path class="drip" d="M 105.2 153.1c-2.5.1-4.1 8.9-7.2 8.9-3.1 0-5.2-5.9-7.9-6-5.2-.1-3.5 10.1-10.5 10.1s-3.4-9.7-5.7-9.7c3.3-4.3 15.5-6.9 15.5-6.9s10.4 1.4 15.8 3.6z" fill="#f37879"/>
+                  <path d="M 141.6 146.1c0 5.4-4.5 9.8-10 9.8-1.9 0-3.6-.5-5.1-1.4-1.5.9-3.2 1.4-5.1 1.4-2.3 0-4.4-.8-6.1-2.1-1.7 1.3-2.7 2-5 2s-2.6-2.8-5.1-2.7c-2.5.1-4.1 3.9-7.2 3.9-3.1 0-5.2-.9-7.9-1-5.2-.1-6.3 4-10.5 4.1s-3.4-3.7-5.7-3.7c-5.5 0-11.5-5-11.5-10.4 0-3.9 2.3-7.2 5.5-8.8-.6-2-.9-4.2-.9-6.8 0-19.1 15.5-34.6 34.6-34.5 19.1 0 34.6 15.5 34.6 34.6 0 2.5-.2 4.6-.7 6.6 3.6 1.4 6.1 4.9 6.1 9z" fill="#f37879"/>
+                  <path d="M 141.6 146.1c0 5.4-4.5 9.8-10 9.8-1.9 0-3.6-.5-5.1-1.4-1.5.9-3.2 1.4-5.1 1.4-2.3 0-4.4-.8-6.1-2.1-1.7 1.3-2.7 2-5 2s-2.6-2.8-5.1-2.7c32.7-8.4 24.7-34.5 20.1-47.8 3 2.8 5.5 6.2 7.4 9.9 2.3 4.6 3.5 9.8 3.5 15.2 0 2.5-.2 4.6-.7 6.6 3.6 1.5 6.1 5 6.1 9.1z" fill="#e2696f"/>
+                  <path d="M 118.7 135.5s1.8 1.5.8 2.5-2.9.3-3-.5 1.1-2.1 2.2-2zm-11.4-14.4c-.5-.7-2.4-.5-2.9.9s1.8 1.9 1.8 1.9c1-.3 1.6-2.2 1.1-2.8zm-24.7 0c-.6.5-.5 2.4.9 3 1.4.6 1.9-1.7 1.9-1.7-.3-1.1-2.1-1.8-2.8-1.3zm16.1 18c-.6.5-.5 2.4.9 3s1.9-1.7 1.9-1.7c-.3-1.1-2.1-1.7-2.8-1.3zm-23.9-1.5c-.6.5-.5 2.4.9 3 1.4.6 1.9-1.7 1.9-1.7-.4-1.1-2.2-1.8-2.8-1.3z" fill="#e2696f"/>
+                </g>
+
+                <!-- Capa 2: vainilla y cobertura de chocolate -->
+                <g class="p9-bite-layer icecreamPieces icecreamPieces--top" data-bite="2">
+                  <path class="drip drip--slow" d="M 99.9 105.5c2.5.1 4.1 8.9 7.2 8.9s5.2-5.9 7.9-6c5.2-.1 3.5 10.1 10.5 10.1s3.4-9.7 5.7-9.7c-6-2.2-14.8-4.1-14.8-4.1s-10.5-.2-16.5.8z" fill="#e2f2e6"/>
+                  <path d="M 63.5 98.5c0 5.4 4.5 9.8 10 9.8 1.9 0 3.6-.5 5.1-1.4 1.5.9 3.2 1.4 5.1 1.4 2.3 0 4.4-.8 6.1-2.1 1.7 1.3 2.7 2 5 2s2.6-2.8 5.1-2.7c2.5.1 4.1 1.9 7.2 1.9s5.2 1.1 7.9 1c5.2-.1 7 3.1 10.5 3.1 1.9 0 3.4-2.7 5.7-2.7 5.5 0 11.5-5 11.5-10.4 0-3.9-2.3-7.2-5.5-8.8.6-2 .9-4.2.9-6.8 0-19.1-15.5-34.6-34.6-34.5-19.1 0-34.6 15.5-34.6 34.6 0 2.5.2 4.6.7 6.6-3.6 1.5-6.1 5-6.1 9z" fill="#f3fff6"/>
+                  <path d="M 99.9 105.5c2.5.1 4.1 2.9 7.2 2.9s5.2.1 7.9 0c5.2-.1 5.4 3.1 9.5 3.1s4.4-2.7 6.7-2.7c5.5 0 11.5-5 11.5-10.4 0-3.9-2.3-7.2-5.5-8.8.6-2 .9-4.2.9-6.8 0-7.1-2.2-13.7-5.8-19.2-.8 16.7 9.3 38.9-32.4 41.9z" fill="#e2f2e6"/>
+                  <path d="M 75.6 93.4v4.7h-1.2l-.7-4.7h1.9zM 123 80.8l-4.2 2.2.4 1.1 4.4-1.5-.6-1.8zm-14.9 22l-4.3-1.9-.6 1 4 2.5.9-1.6zm-13-12.9l1.7-1.3-1.3-1.6-2.2 1.6 1.8 1.3zm36.7 3.5l-.5-2.1-1.9.5.5 2.6 1.9-1zM 82 84.6l-.5-2.1-1.9.5.5 2.6 1.9-1zm24.9-5.8l2-.9-.8-1.8-2.5 1 1.3 1.7zm4.1 11.4l2.5 2.8.3-2.4-1.5-.9-1.3.5zm-23.2 9.1l3.5-1.3-2.2-1.1-1.3 1.1v1.3z" fill="#513510"/>
+                  <path d="M 137.6 73.8c-3.4-15.7-17.1-27.7-33.9-28-16.6-.4-30.9 10.7-34.9 26-1.6 6 1.1 9.1 6.7 9.2 5.6.1 5.4-13.3 12.3-13.3 6.8 0 1.7 13.6 8.2 13.7s5.2-16.1 8.8-16.1c4.5.1 2.1 10 8.9 10.2 6.8.2 1.3-10.5 8.7-11.5 7.4-1 2.9 16 9 16.1 5 .3 7.2-1.6 6.2-6.3z" fill="#381f00"/>
+                  <path d="M 73 69.8c3.4-12.4 14.8-18.7 18.7-19.3-5.5 3-11.9 6.9-18.7 19.3z" fill="#fff"/>
+                </g>
+
+                <!-- Capa 1: Cereza -->
+                <g class="p9-bite-layer icecreamPieces icecreamPieces--cherry" data-bite="1">
+                  <circle cx="103.4" cy="41.9" r="9.3" fill="#a3131a"/>
+                  <path d="M 99.7 35.2c-2.2 2.4-3.1 3.1-4.3 7.2-.4-4.4 3.3-7.2 4.3-7.2z" fill="#fff"/>
+                  <path d="M 103.6 34.9s.4-10.9 14.3-8.1" fill="none" stroke="#000" stroke-width=".5" stroke-miterlimit="10"/>
+                </g>
+              </g>
+            </g>
+
+            <!-- Mano derecha sosteniendo el helado -->
+            <g class="kid-arm-pose kid-arm-pose--balloon">
+              <path d="M 193.8 240.8c1.5 6.3-.6 14.9-5.7 16.2-5.1 1.3-10.6-1.5-12.1-7.8s2.6-15.2 7.8-14.5c5.4.7 9.2 2.7 10 6.1z" fill="#f8d9be"/>
+            </g>
+          </g>
+        </svg>
+
+        <!-- Destello universal -->
+        <span class="cuento-destello cuento-destello--page9-bite" aria-hidden="true"></span>
+      </div>
+
+      <!-- Reclamo dinámico por mordida -->
+      <p class="page9-reclamo" id="page9Reclamo" hidden></p>
+    </div>
+    </div>
+    </div>
+    </article>
+    
+    <!-- PÁGINA 10 -->
+     <article class="page page--10 is-wink" data-page="10" data-requires-interaction="false">
+      <div class="page__content">
+        <p class="story__text page10-copy">
+          <span class="page10-line page10-line--1 is-visible">¡Amor! Te lo comiste todo, TODiTO, y ni siquiera me diste un poquititito.<br>¡Ahora te haré como heladito por malo!</span>
+          <span class="page10-line page10-line--2"> <br>Aunque por lo lejitos, de seguro se iba a derretir el helado antes amor.</span>
+        </p>
+
+    <div class="story__slot page10-slot" data-slot="page-10">
+      <div class="page10-stage is-wink" id="page10Stage">
+        <svg
+          class="page10-svg"
+          id="page10Svg"
+          viewBox="0 0 240 240"
+          role="img"
+          aria-label="La niña feliz con un guiño y luego pensando con travesura"
+        >
+          <defs>
+            <clipPath id="p10-eye-right-clip">
+              <path d="M 123.7 174 C 123.7 159, 128.7 152, 135.7 152 C 142.7 152, 147.7 159, 147.7 174 Q 135.7 168 123.7 174 Z" />
+            </clipPath>
+            <clipPath id="p10-eye-left-think-clip">
+              <path d="M 91.5 174 C 91.5 159, 96.5 152, 103.5 152 C 110.5 152, 115.5 159, 115.5 174 Q 103.5 168 91.5 174 Z" />
+            </clipPath>
+            <clipPath id="p10-mouth-smile-clip">
+              <path d="M 119.6 206.4c-6.1 0-12.2-4.6-12.2-9.5 0-2.1 1.6-3.1 3.9-3.1 2.4 0 4.8.7 8.3.7 3.5 0 5.9-.7 8.3-.7 2.3 0 3.9 1 3.9 3.1 0 4.9-6.1 9.5-12.2 9.5z" />
+            </clipPath>
+          </defs>
+
+          <!--  pelito-->
+
+          <g class="kid-hair">
+            <path
+              class="kid-hair__back"
+              d="M 69 144 C 60 172, 61 208, 68 240 L 171 240 C 178 208, 179 172, 170 144 C 159 114, 140 104, 119.5 104 C 99 104, 80 114, 69 144 Z"
+              fill="#18181d"
+            />
+            <path
+              class="kid-hair__side-l"
+              d="M 71 148 C 65 176, 67 208, 74 240 L 87 240 C 82 206, 83 176, 87 152 Z"
+              fill="#1f1f26"
+            />
+            <path
+              class="kid-hair__side-r"
+              d="M 168 148 C 174 176, 172 208, 165 240 L 152 240 C 157 206, 156 176, 152 152 Z"
+              fill="#1f1f26"
+            />
+          </g>
+
+          <!-- blusa -->
+          <path
+            class="kid-shirt"
+            d="M 81.4 240 L 70.9 240 C 70.9 216, 86 205, 96.5 204 L 133.9 204 C 150 204, 166.3 221, 167.2 240 L 81.4 240 Z"
+            fill="#fd4045"
+          />
+
+          <!-- Cuello -->
+          <path d="M 128 214c0 4.5-6.7 5.7-12.2 5.7s-12.2-1.6-12.2-5.7v-20.6H128V214z" fill="#f8d9be" />
+          <path d="M 128 207s-6.7 1.6-12.2 1.6-12.2-1.5-12.2-1.5v-24.8H128V207z" fill="#e8c3a3" />
+
+          <!-- cabeza -->
+          <path
+            class="kid-skin"
+            d="M 159.7 160.3c0 33.5-12.2 60.5-40.4 60.5-27.7 0-50-27.1-50-60.7s28.1-36.4 46.4-36.4c23.9-.1 44 3 44 36.6z"
+            fill="#f8d9be"
+          />
+
+          <!-- Orejas -->
+          <g class="kid-ears">
+            <ellipse class="kid-ear kid-ear--left" cx="70.5" cy="168" rx="6.5" ry="10" fill="#f8d9be" />
+            <ellipse class="kid-ear kid-ear--right" cx="159.5" cy="168" rx="6.5" ry="10" fill="#f8d9be" />
+          </g>
+
+          <!-- fleco -->
+          <g class="kid-hair__bangs">
+            <path
+              class="kid-hair__bangs-main"
+              d="M 116 107
+                 C 88 107, 69 127, 69 164
+                 C 69 176, 71 195, 73 212
+                 C 74 218, 76 218, 77 212
+                 C 80 190, 92 158, 108 139
+                 C 105 143, 100 147, 96 149
+                 C 93 151, 94 153, 97 153
+                 C 103 152, 109 150, 114 147
+                 C 120 142, 126 138, 128 135
+                 C 129 140, 121 148, 115 153
+                 C 113 155, 114 158, 117 158
+                 C 132 158, 144 150, 151 144
+                 C 150 150, 153 158, 160 196
+                 C 163 158, 163 144, 159 130
+                 C 152 114, 136 107, 116 107 Z"
+              fill="#1f1f26"
+            />
+            <path
+              class="kid-hair__bang-strand-l"
+              d="M 76 132
+                 C 60 185, 72 245, 78 278
+                 L 84 297
+                 C 80 245, 81 185, 85 144 Z"
+              fill="#1f1f26"
+            />
+          </g>
+
+          <!-- mejillas -->
+          <g class="kid-cheeks">
+            <ellipse cx="93.2" cy="183.2" rx="9.5" ry="8.1" fill="#ec544386" />
+            <ellipse cx="145" cy="183.2" rx="8.8" ry="8.1" fill="#ec544386" />
+          </g>
+
+          <!-- nariz -->
+          <g class="kid-nose">
+            <path d="M 126.5 181c0-2.1-3.2-3.7-7.1-3.6s-7 1.8-7 3.8c.1 2.1 14.2 1.9 14.1-.2z" fill="#d3bfae" />
+          </g>
+
+          <!-- expresión 1 -->
+          <g class="p10-expr p10-expr--wink">
+            <!-- Cejas felices -->
+            <path d="M 93 148c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round" />
+            <path d="M 129 148c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round" />
+
+            <!-- Ojo izquierdo guiño-->
+            <path
+              d="M 92.5 166 Q 103.5 156.5 114.5 166"
+              fill="none"
+              stroke="#18181d"
+              stroke-width="3.2"
+              stroke-linecap="round"
+            />
+
+            <!-- Ojo derecho -->
+            <path
+              d="M 123.7 174 C 123.7 159, 128.7 152, 135.7 152 C 142.7 152, 147.7 159, 147.7 174 Q 135.7 168 123.7 174 Z"
+              fill="#fff"
+            />
+            <g clip-path="url(#p10-eye-right-clip)">
+              <circle cx="135.7" cy="164.5" r="7.2" fill="#18181d" />
+              <circle cx="137.3" cy="162.5" r="3.1" fill="#fff" />
+              <circle cx="134.0" cy="166.8" r="1.1" fill="#fff" />
+            </g>
+
+            <!-- Boquita sonriendo feliz  -->
+            <g class="p10-mouth-smile">
+              <path
+                d="M 119.6 206.4c-6.1 0-12.2-4.6-12.2-9.5 0-2.1 1.6-3.1 3.9-3.1 2.4 0 4.8.7 8.3.7 3.5 0 5.9-.7 8.3-.7 2.3 0 3.9 1 3.9 3.1 0 4.9-6.1 9.5-12.2 9.5z"
+                fill="#824547"
+              />
+              <g clip-path="url(#p10-mouth-smile-clip)">
+                <!-- Dientes superiores -->
+                <path
+                  d="M 107.2 193.2 L 132 193.2 L 131.2 198.4 Q 119.6 199.6 108 198.4 Z"
+                  fill="#fffdfd"
+                />
+                <!-- Lengua centrada -->
+                <ellipse cx="119.6" cy="204.2" rx="6.6" ry="4.4" fill="#f37879" />
+              </g>
+            </g>
+          </g>
+
+          <!-- expresión 2 -->
+          <g class="p10-expr p10-expr--thinking">
+            <!-- Cejas -->
+            <path d="M 92 146 Q 100 142 108 147" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round" />
+            <path d="M 128 143 Q 136 138 145 144" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round" />
+
+            <!-- mirada-->
+            <path
+              d="M 91.5 174 C 91.5 159, 96.5 152, 103.5 152 C 110.5 152, 115.5 159, 115.5 174 Q 103.5 168 91.5 174 Z"
+              fill="#fff"
+            />
+            <g clip-path="url(#p10-eye-left-think-clip)">
+              <circle cx="106.5" cy="161" r="6.8" fill="#18181d" />
+              <circle cx="108.2" cy="159.2" r="2.8" fill="#fff" />
+            </g>
+
+            <path
+              d="M 123.7 174 C 123.7 159, 128.7 152, 135.7 152 C 142.7 152, 147.7 159, 147.7 174 Q 135.7 168 123.7 174 Z"
+              fill="#fff"
+            />
+            <g clip-path="url(#p10-eye-right-clip)">
+              <circle cx="138.2" cy="161" r="6.8" fill="#18181d" />
+              <circle cx="139.8" cy="159.2" r="2.8" fill="#fff" />
+            </g>
+
+            <!-- Sonrisa suave -->
+            <path
+              d="M 110 196 Q 121 203.5 131.5 194.5"
+              fill="none"
+              stroke="#824547"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            />
+
+            <g class="p10-mischief-stars">
+              <path
+                class="p10-star p10-star--1"
+                d="M 186 92 L 188.6 98.4 L 195.5 99 L 190.2 103.5 L 191.8 110.2 L 186 106.6 L 180.2 110.2 L 181.8 103.5 L 176.5 99 L 183.4 98.4 Z"
+                fill="#ffe8a3"
+              />
+              <path
+                class="p10-star p10-star--2"
+                d="M 52 112 L 53.8 116.4 L 58.6 116.8 L 54.9 119.9 L 56 124.5 L 52 122 L 48 124.5 L 49.1 119.9 L 45.4 116.8 L 50.2 116.4 Z"
+                fill="#fff59d"
+              />
+              <path
+                class="p10-star p10-star--3"
+                d="M 197 136 L 198.2 139 L 201.5 139.2 L 199 141.3 L 199.7 144.4 L 197 142.7 L 194.3 144.4 L 195 141.3 L 192.5 139.2 L 195.8 139 Z"
+                fill="#ffe8a3"
+              />
+              <path
+                class="p10-star p10-star--4"
+                d="M 44 156 L 45 158.4 L 47.6 158.6 L 45.6 160.3 L 46.2 162.8 L 44 161.4 L 41.8 162.8 L 42.4 160.3 L 40.4 158.6 L 43 158.4 Z"
+                fill="#fff59d"
+              />
+            </g>
+          </g>
+        </svg>
+
+        <span class="cuento-destello cuento-destello--page10" aria-hidden="true"></span>
+      </div>
+    </div>
+    </div>
+    </article>
+    
+    <!-- PÁGINA 11 -->
+     
+    <article class="page page--11" data-page="11" data-requires-interaction="true">
+      <div class="page__content">
+        <p class="story__text page11-copy">
+          <span class="page11-line page11-line--1 is-visible">¡Mmmm, sin globo y sin helado, se complica la misión mi amor!</span>
+        </p>
+        <!-- imagen -->
+         
+        <div class="story__slot page11-slot" data-slot="page-11">
+          <div class="story-stage page11-stage" id="page11Stage" data-hint-count="0">
+            <img class="story-img is-active" src="img/1.png" alt="">
+            <span class="cuento-destello cuento-destello--page11" aria-hidden="true"></span>
+          </div>
+        </div>
+        <p class="page11-wait-banner" id="page11WaitBanner" hidden>
+          <span class="page11-wait-text">Espera<span class="page11-wait-dots" aria-hidden="true">...</span></span>
+        </p>
+      </div>
+    </article>
+    
+    <!-- PÁGINA 12 -->
+     
+    <article class="page page--12" data-page="12" data-requires-interaction="true" aria-hidden="true" hidden>
+      <div class="page__content">
+        <p class="story__text page12-copy">
+          <span class="page12-line page12-line--1 is-visible">¿Escuchaste eso mi amor? Creo que el regalo perfecto está escondido justo aquí...</span>
+          <span class="page12-line page12-line--2"><br>Acércate, amor...</span>
+          <span class="page12-line page12-line--3"><br>Un poquitititito más cerquita amor...</span>
+        </p>
+        <!-- imagenes -->
+         <div class="story__slot page12-slot" data-slot="page-12">
+          <div class="story-stage page12-stage" id="page12Stage" data-hint-count="0">
+            <img class="story-img is-active" src="img/2.png" alt="">
+            <img class="story-img" src="img/3.png" alt="">
+            <img class="story-img" src="img/4.png" alt="">
+            <figure class="story-img-frame page12-boo-frame" data-boo-frame>
+              <img class="story-img" src="img/5.png" alt="">
+              <span class="page12-boo-burst" aria-hidden="true">
+                <span class="page12-boo-ray"></span>
+                <span class="page12-boo-pum">¡Buuuuu!</span>
+              </span>
+            </figure>
+            <button type="button" class="story-tap-hint page12-tap-hint" id="page12TapHint" aria-label="Siguiente imagen">
+              <span class="story-tap-ring" aria-hidden="true"></span>
+            </button>
+            <span class="cuento-destello cuento-destello--page12" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <!-- PÁGINA 13 -->
+     
+    <article class="page page--13" data-page="13" data-requires-interaction="true">
+      <div class="page__content">
+        <p class="story__text page13-copy">
+          <span class="page13-line page13-line--1 is-visible">¡Te asusté, ¿verdad mi amor?! Hehe. Era broma, no te enojes por asustarte, mi señor asustadito.</span>
+          <span class="page13-line page13-line--2"> <br> Ahora sí, en serio mi amor, después de ese susto, fíjate que Lagartin me contó algo...</span>
+        </p>
+        
+        <!-- imagen -->
+         <div class="story__slot page13-slot" data-slot="page-13">
+          <div class="story-stage page13-stage" id="page13Stage" data-hint-count="0">
+            <img class="story-img is-active" src="img/6.png" alt="">
+            <img class="story-img" src="img/7.png" alt="">
+            <span class="cuento-destello cuento-destello--page13" aria-hidden="true"></span>
+          </div>
+        </div>
+        <p class="page13-joke-note" id="page13JokeNote" hidden>
+          Ya pasó el susto mi amor <em class="page13-serious-whisper">¡En serio!</em>
+        </p>
+      </div>
+    </article>
+    
+    <!-- PÁGINA 14 -->
+     <article class="page page--14 is-intro" data-page="14" data-requires-interaction="true">
+      <div class="page__content page14-content">
+        <p class="story__text page14-copy">
+          <span class="page14-line page14-line--1 is-visible">Dice que existe una flor mágica que solo florece cuando alguien tan lindo como tú la toca y con tu amor la podrás hacer florecer y jamás se marchitará, así de mágica como nuestro amor.</span>
+          <span class="page14-line page14-line--2 page14-question is-visible"> <br> Qué opinas amor <br> ¿Quieres buscar la flor mágica?</span>
+        </p>
+
+    <div class="story__slot page14-slot" data-slot="page-14">
+      <div class="page14-stage is-intro" id="page14Stage" data-hint-count="0">
+        <div class="page14-scene" id="page14Scene">
+          <svg
+            class="page14-svg"
+            id="page14Svg"
+            viewBox="0 0 320 355"
+            role="img"
+            aria-label="Farol mágico apagado en la noche con camino de pisadas hacia el botón siguiente"
+          >
+            <defs>
+              <radialGradient id="p14HaloGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#fff5c4" stop-opacity="0.92" />
+                <stop offset="45%" stop-color="#ffbe4f" stop-opacity="0.42" />
+                <stop offset="100%" stop-color="#ffbe4f" stop-opacity="0" />
+              </radialGradient>
+
+              <linearGradient id="p14LanternBody" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#3c3947" />
+                <stop offset="100%" stop-color="#1e1c26" />
+              </linearGradient>
+
+              <linearGradient id="p14GoldTrim" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#e5b84b" />
+                <stop offset="50%" stop-color="#ffe699" />
+                <stop offset="100%" stop-color="#c9932c" />
+              </linearGradient>
+
+              <linearGradient id="p14GlassLit" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#fff7cc" />
+                <stop offset="100%" stop-color="#ffbe4f" />
+              </linearGradient>
+            </defs>
+
+            <circle class="p14-halo" cx="160" cy="145" r="96" fill="url(#p14HaloGrad)" />
+
+            <!-- Estrellitas y copos -->
+            <g class="p14-stars">
+              <path class="p14-star p14-star--1" d="M 88 94 L 91 102 L 99 105 L 91 108 L 88 116 L 85 108 L 77 105 L 85 102 Z" fill="#ffe082" />
+              <path class="p14-star p14-star--2" d="M 232 110 L 234.5 116 L 240.5 118.5 L 234.5 121 L 232 127 L 229.5 121 L 223.5 118.5 L 229.5 116 Z" fill="#ffe082" />
+              <path class="p14-star p14-star--3" d="M 216 176 L 218 181 L 223 183 L 218 185 L 216 190 L 214 185 L 209 183 L 214 181 Z" fill="#fff3c4" />
+              <path class="p14-star p14-star--4" d="M 104 188 L 105.8 192.5 L 110.3 194.3 L 105.8 196.1 L 104 200.6 L 102.2 196.1 L 97.7 194.3 L 102.2 192.5 Z" fill="#ffd54f" />
+              <circle class="p14-spark" cx="62" cy="154" r="2.2" fill="#ffffff" opacity="0.65" />
+              <circle class="p14-spark" cx="258" cy="156" r="2.4" fill="#ffe699" opacity="0.65" />
+              <circle class="p14-spark" cx="56" cy="252" r="2" fill="#ffffff" opacity="0.55" />
+              <circle class="p14-spark" cx="268" cy="264" r="2.2" fill="#ffe699" opacity="0.55" />
+            </g>
+
+            <!-- Base de nieve -->
+            <g class="p14-snow">
+              <ellipse cx="160" cy="224" rx="68" ry="13" fill="#dce3ec" opacity="0.72" />
+              <ellipse cx="144" cy="226" rx="34" ry="7" fill="#f5f8fc" opacity="0.82" />
+              <ellipse cx="183" cy="223" rx="26" ry="6" fill="#eef3f8" opacity="0.85" />
+            </g>
+
+            <!-- Farol -->
+            <g
+              class="p14-lantern is-off"
+              id="p14Lantern"
+              role="button"
+              tabindex="0"
+              aria-label="Toca el farol para encenderlo y abrir el camino"
+            >
+              <!-- Argolla superior -->
+              <path
+                d="M 136 66 C 136 40, 184 40, 184 66"
+                fill="none"
+                stroke="url(#p14GoldTrim)"
+                stroke-width="6.5"
+                stroke-linecap="round"
+              />
+              <circle cx="160" cy="64" r="7" fill="url(#p14GoldTrim)" stroke="#262330" stroke-width="2" />
+
+              <!-- Tapa superior -->
+              <rect x="135" y="72" width="50" height="14" rx="5" fill="url(#p14LanternBody)" stroke="#14121a" stroke-width="2.5" />
+              <rect x="143" y="76" width="7" height="7" rx="2" fill="#9ea6b5" class="p14-vent" />
+              <rect x="156.5" y="76" width="7" height="7" rx="2" fill="#9ea6b5" class="p14-vent" />
+              <rect x="170" y="76" width="7" height="7" rx="2" fill="#9ea6b5" class="p14-vent" />
+
+              <!-- Sombrero del farol -->
+              <path
+                d="M 106 118 C 114 96, 136 85, 160 85 C 184 85, 206 96, 214 118 Z"
+                fill="url(#p14LanternBody)"
+                stroke="#14121a"
+                stroke-width="2.8"
+                stroke-linejoin="round"
+              />
+              <path d="M 111 116 L 209 116 L 205 124 L 115 124 Z" fill="url(#p14GoldTrim)" />
+              <polygon points="160,99 164,105 160,111 156,105" fill="#ffd966" class="p14-gem" />
+
+              <!-- Cristal -->
+              <polygon
+                class="p14-glass"
+                points="120,124 200,124 191,203 129,203"
+                fill="#596173"
+                stroke="#1c1a24"
+                stroke-width="2.8"
+              />
+
+              <!-- Vela -->
+              <rect x="150" y="170" width="20" height="31" rx="4" fill="#eef1f6" />
+              <path d="M 150 175 Q 154 181 158 175 Q 162 182 166 176 Q 168 179 170 175 L 170 170 L 150 170 Z" fill="#fff" />
+              <line x1="160" y1="163" x2="160" y2="170" stroke="#2c2834" stroke-width="2.2" stroke-linecap="round" />
+
+              <!-- Llama -->
+              <g class="p14-flame">
+                <path
+                  d="M 160 137 C 169 149, 171 158, 165 164 C 162 167, 158 167, 155 164 C 149 158, 151 149, 160 137 Z"
+                  fill="#ffae2b"
+                />
+                <path
+                  d="M 160 146 C 164.5 153, 165 159, 162 162.5 C 160.5 164, 159.5 164, 158 162.5 C 155 159, 155.5 153, 160 146 Z"
+                  fill="#fffbe0"
+                />
+              </g>
+
+              <!-- Barras laterales -->
+              <line x1="140" y1="124" x2="144" y2="203" stroke="#23202c" stroke-width="3.2" />
+              <line x1="180" y1="124" x2="176" y2="203" stroke="#23202c" stroke-width="3.2" />
+
+              <!-- Base del farol -->
+              <path d="M 118 203 L 202 203 L 208 214 L 112 214 Z" fill="url(#p14GoldTrim)" />
+              <rect x="116" y="213" width="88" height="14" rx="4" fill="url(#p14LanternBody)" stroke="#14121a" stroke-width="2.6" />
+              <polygon points="160,216 163.5,220 160,224 156.5,220" fill="#ffd966" class="p14-gem" />
+            </g>
+
+            <!-- Camino -->
+            <path
+              class="p14-trail-line"
+              id="p14TrailLine"
+              d="M 196 227 C 242 232, 248 268, 198 278 C 122 292, 92 296, 128 318 C 166 340, 242 336, 266 350"
+              fill="none"
+              stroke="#6d7485"
+              stroke-width="3.2"
+              stroke-linecap="round"
+              stroke-dasharray="7 8"
+            />
+            <path
+              class="p14-trail-glow"
+              id="p14TrailGlow"
+              d="M 196 227 C 242 232, 248 268, 198 278 C 122 292, 92 296, 128 318 C 166 340, 242 336, 266 350"
+              fill="none"
+              stroke="#ffd452"
+              stroke-width="3.6"
+              stroke-linecap="round"
+            />
+
+            <!-- huellitas -->
+            <g class="p14-footprints" id="p14Footprints"></g>
+
+            <!-- Círculo indicador -->
+            <g class="p14-path-cue" id="p14PathCue" role="button" tabindex="0" aria-label="Toca el inicio del camino para encender el farol">
+              <circle class="p14-path-cue__ring" cx="196" cy="227" r="14" fill="none" stroke="#ffd452" stroke-width="2.4" />
+              <circle class="p14-path-cue__dot" cx="196" cy="227" r="5" fill="#fff3c4" />
+            </g>
+          </svg>
+        </div>
+
+        <!-- Confirmación -->
+        <p class="page14-thanks" id="page14Thanks" hidden>
+          ¡Aceptaste Mi amor! Este camino te lleva a la flor mágica...
+        </p>
+      </div>
+    </div>
+    </div>
+    </article>
+    
+    <!-- PÁGINA 15 -->
+     
+    <article class="page page--15" data-page="15" data-requires-interaction="true" aria-hidden="true" hidden>
+      <div class="page__content">
+        <p class="story__text page15-copy">
+          ¡Ups! Pues no sé dónde está amor, pero Lagartin sí sabe; enviémosle este mensajito en avión para que nos diga dónde está la ubicación de la flor mi amor.
+        </p>
+
+    <!-- svg de avion de papel -->
+    <div class="story__slot page15-slot" data-slot="page-15">
+      <div class="page15-stage is-ready" id="page15Stage" data-hint-count="0">
+        <div class="page15-sky-wrap" id="page15SkyWrap">
+          <svg
+            class="page15-svg page15-svg--sky"
+            id="page15PlaneSvg"
+            viewBox="0 0 370.1 260"
+            role="button"
+            tabindex="0"
+            aria-label="Toca el avión de papel para enviarlo"
+          >
+            <!-- Nubes heredadas de la página 16 -->
+            <g id="page15Clouds" class="mailbox-clouds p15-clouds" aria-hidden="true">
+              <g class="mailbox-cloud mailbox-cloud--1">
+                <path fill="#FFFFFF" opacity="0.92" d="M310.2,64.9c0,3.4-3.8,7-8.1,7c-3.2,0-5.9-1.4-7.2-3.6c-1.4,2.6-4.8,4.3-8.8,4.3c-5.2,0-9.4-3-9.4-6.6c0,0,0.6,8.8-9,7.6c0,0-8-0.6-8.6-5.5c0,0-1.2-3,3-5.4c0,0-8.1,2.3-8.6-3.3c0,0-0.2-3,1.8-4.5c0,0,2.4-2.2,5.9-0.8c0,0-3.4-5,1.7-8.2c0,0,3.8-3,8,0.9c0,0-0.4-6.3,7-6.2c0,0-1.3-7.4,7.4-9.3c0,0,5.7-1.4,8.5,5.3c0,0,5.3-5.5,11.8-1.4c0,0,3.4,1.9,3.6,6.6c0,0,5.3-4.3,10.6-1.1c0,0,3.7,2,2.5,7.4c0,0,5.9-1.3,7.4,5.7c0,0,6.6-4.6,9.7,3c0,0,1.3-3.6,6.3-3c0,0,3.8,1.3,4.6,4.6c0,0,0.7-1.7,3.3-1.6c0,0,2.6-0.1,3,2.6c0,0-0.1,3.2-4.4,3c0,0-1.6-0.6-1.8-1c-0.2-0.4-0.2-0.4-0.2-0.4s0.2,4.6-5,5.6c0,0-5.6,0.6-6.9-2.4c0,0-1.3,5-6.9,4.3c-5.4,0.3-6.6-4.6-6.6-4.6c-0.6,3.2-3.8,5.6-7.6,5.6C313.3,68.8,311.2,66.9,310.2,64.9z"/>
+                <path fill="#ECF2F7" d="M324.9,63.8c1.3,5,6.6,4.6,6.6,4.6c5.6,0.6,6.9-4.3,6.9-4.3c1.3,3,6.9,2.4,6.9,2.4c5.2-1,5-5.6,5-5.6s0,0,0.2,0.4c0.2,0.4,1.8,1,1.8,1c4.3,0.2,4.4-3,4.4-3c0-0.1-0.1-0.2-0.1-0.3c-3.1,4.4-6.4,0.5-6.4,0.5c-5.3,7.4-13.8,3.2-13.8,3.2c-2.8,2.9-7.4,1.4-7.4,1.4c-4.9-0.6-5.6-3.2-5.6-3.2c-2.6,2.7-5.8,3.2-5.8,3.2c-6.2,1.6-9.8-3.7-9.8-3.7c-0.2,3.1-4.1,5.1-4.1,5.1c-5,3.7-9.9-0.4-9.9-0.4c-1.3,3-4.3,3.7-4.3,3.7c-8.8,0.5-9.9-6.6-9.9-6.6c-0.3,0.8-2.1,2.5-2.1,2.5c-5.8,5.7-14,1.7-14,1.7c-3.9-1.9-0.8-3.9-0.8-3.9l-1,0.3c0.3-0.1,0.6-0.2,0.6-0.2c-4.2,2.3-3,5.4-3,5.4c0.6,4.9,8.6,5.5,8.6,5.5c8.8,1,9.1-6.1,9.1-7.4c0.2,3.6,4.3,6.4,9.4,6.4c4,0,7.5-1.8,8.8-4.3c1.2,2.1,4,3.6,7.2,3.6c4.3,0,8.1-3.6,8.1-7l2.1,2.7c1.9,2.3,5,1.8,5,1.8C321.2,69.4,324.4,67,324.9,63.8z"/>
+              </g>
+
+              <g class="mailbox-cloud mailbox-cloud--2">
+                <path fill="#FFFFFF" opacity="0.9" d="M62.3,42.5c0,0-6.6,4-8.2-2.1c0,0-0.9-8.2,9.3-7.4c0,0,0.5-5.7,7.3-5.9c0,0,7.9-0.8,9.8,7.3c0,0,6.2-5.9,10.4,1.4c0,0,2.8,6.2-3.3,8.5c0,0-4.6,1.6-6.6-1.7c0,0-1.9,5.5-6.5,5.1c0,0-5.4,0.5-5.7-4.6c0,0,0,2.4-3.2,2.7C65.6,45.8,61.6,45.7,62.3,42.5z"/>
+                <path fill="#ECF2F7" d="M86.7,42.5c-3.8,1.4-5.5-1.7-5.5-1.7c-2.5,4-7.5,3.9-7.5,3.9c-3.6,0.3-4.7-3.1-4.7-3.1c-0.9,3.8-5.1,2.5-5.1,2.5c-2-0.9-0.9-3.8-0.9-3.8c-0.9,0.6-3.8,1.4-3.8,1.4c-4.3,1.3-5-3-5-3l-0.1,0c-0.1,1-0.1,1.7-0.1,1.7c1.6,6,8.2,2.1,8.2,2.1c-0.6,3.2,3.3,3.3,3.3,3.3c3.2-0.3,3.2-2.7,3.2-2.7c0.3,5.1,5.7,4.6,5.7,4.6c4.6,0.5,6.5-5.1,6.5-5.1c2.1,3.3,6.6,1.7,6.6,1.7c3.4-1.3,4.1-3.8,4-5.8C90.2,42,86.7,42.5,86.7,42.5z"/>
+              </g>
+
+              <g class="mailbox-cloud mailbox-cloud--3">
+                <path fill="#FFFFFF" opacity="0.85" d="M25.9,112.7c0,0-4.1-2.2-1.1-5.3c0,0,2.9-3.2,5.9-0.1c0,0,0.7-9,9.5-9c0,0,5.9,1.1,6.9,7.9c0,0,4.9-2.9,7.3,2.6c0,0,1.1,2.2-1.6,2.8L25.9,112.7z"/>
+                <path fill="#ECF2F7" d="M24,110.8c0.6,1.2,1.9,1.9,1.9,1.9l26.9-1.1c2.6-0.5,1.6-2.8,1.6-2.8c-2.8,1.6-12.1,1.6-12.1,1.6C28.9,112.6,25.1,111.6,24,110.8z"/>
+              </g>
+            </g>
+
+            <g class="p15-sparkles" aria-hidden="true">
+              <path class="p15-sparkle p15-sparkle--1" d="M 110 156 L 113.5 165 L 122.5 168.5 L 113.5 172 L 110 181 L 106.5 172 L 97.5 168.5 L 106.5 165 Z" fill="#ffe082" />
+              <path class="p15-sparkle p15-sparkle--2" d="M 192 126 L 195 133.5 L 202.5 136.5 L 195 139.5 L 192 147 L 189 139.5 L 181.5 136.5 L 189 133.5 Z" fill="#fff4b8" />
+              <path class="p15-sparkle p15-sparkle--3" d="M 272 96 L 274.5 102 L 280.5 104.5 L 274.5 107 L 272 113 L 269.5 107 L 263.5 104.5 L 269.5 102 Z" fill="#ffd54f" />
+            </g>
+
+            <g class="p15-plane" id="p15Plane">
+              <g class="p15-plane-float">
+                <g transform="translate(88, 108) scale(0.175)">
+                  <polygon fill="#D8D8D8" points="72.008,0 274.113,140.173 274.113,301.804 390.796,221.102 601.682,367.302 1131.53,0.223" />
+                  <polygon fill="#C4C4C3" points="1131.53,0.223 274.113,140.173 274.113,301.804 390.796,221.102" />
+                </g>
+              </g>
+            </g>
+          </svg>
+
+          <p class="page15-sent-message" id="page15SentBadge" role="status" aria-live="polite" hidden>
+            Mensajito enviado a Lagartin
+          </p>
+
+          <span class="cuento-destello cuento-destello--page15" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+    </div>
+    </article>
+    
+    <!-- PÁGINA 16 -->
+     
+    <article class="page page--16" data-page="16" data-requires-interaction="true">
+      <div class="page__content">
+        <p class="story__text">
+          <span class="page16-intro">¡Mi súper esposo! La banderita del buzón se movió...</span>
+          <span class="page16-rest"> Creo que tenemos noticias de Lagartin.</span>
+        </p>
+
+    <!-- svg interactivo de buzón -->
+    <div class="story__slot" data-slot="page-16">
+      <div class="mailbox-stage" id="page16MailboxStage">
+        <svg id="page16MailboxSVG" viewBox="0 0 370.1 370.4" aria-label="Buzón mágico con bandera levantada">
+          <!-- Nubes animadas -->
+          <g id="page16Clouds" class="mailbox-clouds">
+            <g class="mailbox-cloud mailbox-cloud--1">
+              <path fill="#FFFFFF" opacity="0.92" d="M310.2,64.9c0,3.4-3.8,7-8.1,7c-3.2,0-5.9-1.4-7.2-3.6c-1.4,2.6-4.8,4.3-8.8,4.3c-5.2,0-9.4-3-9.4-6.6c0,0,0.6,8.8-9,7.6c0,0-8-0.6-8.6-5.5c0,0-1.2-3,3-5.4c0,0-8.1,2.3-8.6-3.3c0,0-0.2-3,1.8-4.5c0,0,2.4-2.2,5.9-0.8c0,0-3.4-5,1.7-8.2c0,0,3.8-3,8,0.9c0,0-0.4-6.3,7-6.2c0,0-1.3-7.4,7.4-9.3c0,0,5.7-1.4,8.5,5.3c0,0,5.3-5.5,11.8-1.4c0,0,3.4,1.9,3.6,6.6c0,0,5.3-4.3,10.6-1.1c0,0,3.7,2,2.5,7.4c0,0,5.9-1.3,7.4,5.7c0,0,6.6-4.6,9.7,3c0,0,1.3-3.6,6.3-3c0,0,3.8,1.3,4.6,4.6c0,0,0.7-1.7,3.3-1.6c0,0,2.6-0.1,3,2.6c0,0-0.1,3.2-4.4,3c0,0-1.6-0.6-1.8-1c-0.2-0.4-0.2-0.4-0.2-0.4s0.2,4.6-5,5.6c0,0-5.6,0.6-6.9-2.4c0,0-1.3,5-6.9,4.3c-5.4,0.3-6.6-4.6-6.6-4.6c-0.6,3.2-3.8,5.6-7.6,5.6C313.3,68.8,311.2,66.9,310.2,64.9z"/>
+              <path fill="#ECF2F7" d="M324.9,63.8c1.3,5,6.6,4.6,6.6,4.6c5.6,0.6,6.9-4.3,6.9-4.3c1.3,3,6.9,2.4,6.9,2.4c5.2-1,5-5.6,5-5.6s0,0,0.2,0.4c0.2,0.4,1.8,1,1.8,1c4.3,0.2,4.4-3,4.4-3c0-0.1-0.1-0.2-0.1-0.3c-3.1,4.4-6.4,0.5-6.4,0.5c-5.3,7.4-13.8,3.2-13.8,3.2c-2.8,2.9-7.4,1.4-7.4,1.4c-4.9-0.6-5.6-3.2-5.6-3.2c-2.6,2.7-5.8,3.2-5.8,3.2c-6.2,1.6-9.8-3.7-9.8-3.7c-0.2,3.1-4.1,5.1-4.1,5.1c-5,3.7-9.9-0.4-9.9-0.4c-1.3,3-4.3,3.7-4.3,3.7c-8.8,0.5-9.9-6.6-9.9-6.6c-0.3,0.8-2.1,2.5-2.1,2.5c-5.8,5.7-14,1.7-14,1.7c-3.9-1.9-0.8-3.9-0.8-3.9l-1,0.3c0.3-0.1,0.6-0.2,0.6-0.2c-4.2,2.3-3,5.4-3,5.4c0.6,4.9,8.6,5.5,8.6,5.5c8.8,1,9.1-6.1,9.1-7.4c0.2,3.6,4.3,6.4,9.4,6.4c4,0,7.5-1.8,8.8-4.3c1.2,2.1,4,3.6,7.2,3.6c4.3,0,8.1-3.6,8.1-7l2.1,2.7c1.9,2.3,5,1.8,5,1.8C321.2,69.4,324.4,67,324.9,63.8z"/>
+            </g>
+
+            <g class="mailbox-cloud mailbox-cloud--2">
+              <path fill="#FFFFFF" opacity="0.9" d="M62.3,42.5c0,0-6.6,4-8.2-2.1c0,0-0.9-8.2,9.3-7.4c0,0,0.5-5.7,7.3-5.9c0,0,7.9-0.8,9.8,7.3c0,0,6.2-5.9,10.4,1.4c0,0,2.8,6.2-3.3,8.5c0,0-4.6,1.6-6.6-1.7c0,0-1.9,5.5-6.5,5.1c0,0-5.4,0.5-5.7-4.6c0,0,0,2.4-3.2,2.7C65.6,45.8,61.6,45.7,62.3,42.5z"/>
+              <path fill="#ECF2F7" d="M86.7,42.5c-3.8,1.4-5.5-1.7-5.5-1.7c-2.5,4-7.5,3.9-7.5,3.9c-3.6,0.3-4.7-3.1-4.7-3.1c-0.9,3.8-5.1,2.5-5.1,2.5c-2-0.9-0.9-3.8-0.9-3.8c-0.9,0.6-3.8,1.4-3.8,1.4c-4.3,1.3-5-3-5-3l-0.1,0c-0.1,1-0.1,1.7-0.1,1.7c1.6,6,8.2,2.1,8.2,2.1c-0.6,3.2,3.3,3.3,3.3,3.3c3.2-0.3,3.2-2.7,3.2-2.7c0.3,5.1,5.7,4.6,5.7,4.6c4.6,0.5,6.5-5.1,6.5-5.1c2.1,3.3,6.6,1.7,6.6,1.7c3.4-1.3,4.1-3.8,4-5.8C90.2,42,86.7,42.5,86.7,42.5z"/>
+            </g>
+
+            <g class="mailbox-cloud mailbox-cloud--3">
+              <path fill="#FFFFFF" opacity="0.85" d="M25.9,112.7c0,0-4.1-2.2-1.1-5.3c0,0,2.9-3.2,5.9-0.1c0,0,0.7-9,9.5-9c0,0,5.9,1.1,6.9,7.9c0,0,4.9-2.9,7.3,2.6c0,0,1.1,2.2-1.6,2.8L25.9,112.7z"/>
+              <path fill="#ECF2F7" d="M24,110.8c0.6,1.2,1.9,1.9,1.9,1.9l26.9-1.1c2.6-0.5,1.6-2.8,1.6-2.8c-2.8,1.6-12.1,1.6-12.1,1.6C28.9,112.6,25.1,111.6,24,110.8z"/>
+            </g>
+          </g>
+
+          <!-- Poste del buzón -->
+          <g id="page16Post">
+            <rect x="180.3" y="162.9" fill="#F6B800" width="9.8" height="192" rx="3"/>
+            <polyline fill="#F4B009" points="190.1,191.4 180.3,191.4 180.3,162.9 190.1,162.9"/>
+            <ellipse cx="185.2" cy="355" rx="46" ry="7" fill="rgba(0, 0, 0, 0.08)"/>
+          </g>
+
+          <!-- Cuerpo del buzón -->
+          <g id="page16Mailbox">
+            <polyline fill="#D85168" points="191.6,157.3 191.6,95.2 179.7,72.2 156.3,66.6 142.2,70.6 132.9,82.2 129.7,93.5 129.7,157.3 191.6,157.3"/>
+
+            <!-- Arco frontal -->
+            <path fill="#F1AEC6" d="M127.2,157.3V95.2c0,0-1.8-32.1,33.5-32.1v5.3c0,0-28.1-1.4-28.4,26.8l0.2,62.1H127.2"/>
+            <polyline fill="#F1AEC6" points="175.9,68.4 175.3,68.3 175.3,63.1 176.2,63.1 175.9,68.4"/>
+
+            <path fill="#F1AEC6" d="M190.1,157.3V95.2c0,0,2-32.5-33.5-32.1v5.3c0,0,28.1-1.4,28.4,26.8l-0.2,62.1H190.1"/>
+            <rect x="190.1" y="156.9" fill="#D85168" width="69.3" height="6.1"/>
+            <polyline fill="#E96F8C" points="190.3,156.9 190.3,94.7 247.8,94.7 247.8,156.9 190.3,156.9"/>
+            <path fill="#ED8BA6" d="M190.2,94.7c0,0,0.6-29.9-30.3-31.5l63.5-0.5c0,0,23.3,2.5,24.4,32.1l-55.2,0"/>
+
+            <!-- Brillos superiores del techo -->
+            <rect x="191.6" y="68.8" width="5.6" height="3.4" rx="1.7" fill="#F5D5E4"/>
+            <rect x="201.4" y="68.8" width="18.9" height="3.2" rx="1.6" fill="#F5D5E4"/>
+
+            <!-- Base inferior delantera -->
+            <rect x="125.6" y="156.9" fill="#ED8BA6" width="64.5" height="6.1"/>
+
+            <!-- Tapa delantera cerrada -->
+            <g class="mailbox-door" id="page16MailboxDoor">
+              <path fill="#E96F8C" d="M190.1,157.3V95.5c0,0,1.7-30.1-31.3-32.4c0,0-33.2-2.5-33.2,33.8v60.4H190.1z"/>
+              <path fill="#F1AEC6" d="M185.3,162.9l-0.1-67.8c0,0,3.3-26.4-29.3-32.1c0,0,33.4-2.1,34.1,32.1v67.8H185.3z"/>
+            </g>
+
+            <!-- Sobre que sale al abrirse  -->
+            <g class="mailbox-letter" id="page16Letter">
+              <!-- Cuerpo del sobre -->
+              <rect x="111.6" y="94" width="94.2" height="62.6" rx="4.7" fill="#FFF6E5"/>
+              <!-- Solapa inferior -->
+              <path fill="#F3E2C6" d="M116.3,156.6h84.8c2.6,0,4.7-2.1,4.7-4.7v-1.2L161,117.7c-1.3-0.9-3.3-0.9-4.6,0l-44.9,32.7v1.4C111.5,154.5,113.7,156.6,116.3,156.6z"/>
+              <!-- Solapa superior -->
+              <path fill="#FFFBF2" d="M201.1,94h-84.8c-2.6,0-4.7,2.1-4.7,4.7v1.2l44.9,34.4c1.3,0.9,3.3,0.9,4.6,0l44.9-34.2v-1.4C205.8,96.1,203.7,94,201.1,94z"/>
+              <!-- Sello de corazón en el centro del sobre -->
+              <path fill="#E96F8C" d="M164.8,117.2c-2.5,0-4.7,1.1-6.1,3c-1.4-1.8-3.6-3-6.1-3c-4.3,0-7.7,3.5-7.7,7.7c0,5.3,6.1,9.6,13.8,15.8c7.7-6.2,13.8-10.5,13.8-15.8C172.5,120.7,169,117.2,164.8,117.2z"/>
+              <!-- Brillo sutil en el corazón -->
+              <circle cx="151.6" cy="122.4" r="1.6" fill="#F5D5E4" opacity="0.85"/>
+            </g>
+          </g>
+
+          <!-- banderita -->
+          <g class="mailbox-flag-btn" id="page16FlagBtn" role="button" tabindex="0" aria-label="Toca la banderita del buzón">
+            <circle cx="220.8" cy="80" r="46" fill="transparent"/>
+
+            <g class="mailbox-flag" id="page16Flag">
+              <circle fill="#D74F66" cx="220.5" cy="125.3" r="8.3"/>
+              <polyline fill="#F6B800" points="229.1,120.2 310.5,120.2 310.5,125.3 229.1,125.3 229.1,120.2"/>
+              <circle fill="#F4B009" cx="220.8" cy="122.8" r="8.7"/>
+              <circle fill="#FBCD47" cx="220.8" cy="122.8" r="4.1"/>
+              <path fill="#009DCC" d="M310.5,125.3l-8.7,21.5c0,0-1.2,2.4-3.4,2.4c-2.2,0-3.6-2.1-3.6-2.1l-9.7-21.8H310.5z"/>
+            </g>
+          </g>
+        </svg>
+
+        <span class="mailbox-tap-hint" id="page16TapHint">Veamos qué hay adentro mi amor...</span>
+      </div>
+    </div>
+    </div>
+    </article>
+    
+    <!-- PÁGINA 17 -->
+     
+    <article class="page page--17" data-page="17" data-requires-interaction="true">
+      <div class="page__content text-center">
+        <p class="story__text mb-3">
+          Mira qué bonito sobre nos mandó Lagartin amor... <br> ¿Qué crees que diga adentro?
+        </p>
+
+    <div class="story__slot" data-slot="page-17">
+      <span class="cuento-destello cuento-destello--page17" aria-hidden="true"></span>
+
+      <button
+        type="button"
+        class="xmas-envelope-btn"
+        id="page17EnvelopeBtn"
+        aria-pressed="false"
+        aria-label="Toca el sobre para abrirlo"
+      >
+        <div class="xmas-envelope-stage">
+          <svg class="xmas-envelope-svg" viewBox="0 0 320 245" focusable="false">
+            <defs>
+              <linearGradient id="xmasEnvBody" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFF6E5" />
+                <stop offset="100%" stop-color="#F3E2C6" />
+              </linearGradient>
+              <linearGradient id="xmasEnvFlap" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#FFFBF2" />
+                <stop offset="100%" stop-color="#EFE0C4" />
+              </linearGradient>
+              <filter id="xmasSheetGlow" x="-35%" y="-35%" width="170%" height="170%">
+                <feGaussianBlur stdDeviation="6" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <!-- Sombra suave -->
+            <ellipse cx="160" cy="230" rx="116" ry="9" fill="rgba(0, 0, 0, 0.22)" />
+
+            <!-- Interior del sobre -->
+            <polygon points="36,98 160,166 284,98 284,212 36,212" fill="#DFC9A8" />
+
+            <!-- Cuerpo frontal del sobre -->
+            <rect x="36" y="98" width="248" height="118" rx="12" fill="url(#xmasEnvBody)" stroke="#DEC8A6" stroke-width="1.5" />
+            <polygon points="36,98 160,168 36,216" fill="#F2E1C4" opacity="0.72" />
+            <polygon points="284,98 160,168 284,216" fill="#EAD7B7" opacity="0.78" />
+            <polygon points="36,216 160,150 284,216" fill="#FFF8EC" stroke="#E4D1B1" stroke-width="1" />
+
+            <!-- Solapa superior -->
+            <g class="xmas-envelope-flap" id="page17Flap">
+              <polygon points="36,98 160,176 284,98" fill="url(#xmasEnvFlap)" />
+              <polygon points="36,98 160,176 284,98" fill="none" stroke="#DFC7A2" stroke-width="1.5" opacity="0.85" />
+            </g>
+
+            <!-- Hoja -->
+            <g class="xmas-letter-sheet" id="page17LetterSheet">
+              <rect
+                x="56"
+                y="42"
+                width="208"
+                height="168"
+                rx="10"
+                fill="#FFFDF7"
+                stroke="#E7D4B4"
+                stroke-width="2"
+                filter="url(#xmasSheetGlow)"
+              />
+              <line x1="84" y1="74" x2="236" y2="74" stroke="#DFC7A2" stroke-width="3" stroke-linecap="round" opacity="0.85" />
+              <line x1="84" y1="96" x2="216" y2="96" stroke="#DFC7A2" stroke-width="3" stroke-linecap="round" opacity="0.72" />
+              <line x1="84" y1="118" x2="196" y2="118" stroke="#DFC7A2" stroke-width="3" stroke-linecap="round" opacity="0.58" />
+              <path
+                fill="#E96F8C"
+                transform="translate(160, 152) scale(1.1) translate(-158.7, -125.3)"
+                d="M164.8,117.2c-2.5,0-4.7,1.1-6.1,3c-1.4-1.8-3.6-3-6.1-3c-4.3,0-7.7,3.5-7.7,7.7c0,5.3,6.1,9.6,13.8,15.8c7.7-6.2,13.8-10.5,13.8-15.8C172.5,120.7,169,117.2,164.8,117.2z"
+              />
+            </g>
+
+            <!-- Sello  -->
+            <g class="xmas-envelope-seal" id="page17Seal">
+              <path
+                fill="#E96F8C"
+                transform="translate(160, 162) scale(1.3) translate(-158.7, -125.3)"
+                d="M164.8,117.2c-2.5,0-4.7,1.1-6.1,3c-1.4-1.8-3.6-3-6.1-3c-4.3,0-7.7,3.5-7.7,7.7c0,5.3,6.1,9.6,13.8,15.8c7.7-6.2,13.8-10.5,13.8-15.8C172.5,120.7,169,117.2,164.8,117.2z"
+              />
+              <circle cx="153.2" cy="156.8" r="1.7" fill="#F5D5E4" opacity="0.85" />
+            </g>
+          </svg>
+
+          <!-- Lagartin -->
+          <img
+            class="xmas-lagartin-corner"
+            src="img/lagartin.png"
+            alt="Lagartín"
+          />
+        </div>
+
+        <span class="xmas-envelope-hint" id="page17EnvelopeHint">
+          Vamos a abrirlo amor
+        </span>
+      </button>
+    </div>
+    </div>
+    </article>
+    
+    <!-- PÁGINA 18 -->
+     
+    <article class="page page--18" data-page="18" data-requires-interaction="false">
+      <div class="page__content text-center">
+        <!-- carta -->
+        <div class="story__slot" data-slot="page-18">
+          <button
+          type="button"
+          class="carta-frame"
+          id="page18CartaBtn"
+          aria-expanded="false"
+          aria-label="Ampliar carta para leerla mejor">
+          <img class="carta" src="img/carta.png" alt="Carta escrita por Lagartin" />
+          <span class="carta-zoom-hint">Toca para acercar amor</span>
+          </button>
+        </div>
+      
+        <p class="story__text page18-copy">
+          ¡Ohhh mi amor! ¿Estás listo para resolver el acertijo? Si es así, ¡continuemos mi súper esposo!...
+        </p>
+      </div>
+    </article>
+    
+    <!-- PÁGINA 19 -->
+     
+    <article class="page page--19" data-page="19" data-requires-interaction="true">
+      <div class="page__content text-center">
+        <p class="story__text page19-lead">
+          Acertijo: Toca cada pista para descubrir dónde está la flor...
+        </p>
+
+    <div class="story__slot" data-slot="page-19">
+      <div class="riddle-card" id="page19RiddleCard">
+        <div class="riddle-card__header">
+          <span class="riddle-card__badge">Pistas navideñas</span>
+          <span class="riddle-card__progress" id="page19Progress">0 / 3 leídas</span>
+        </div>
+
+        <div class="riddle-accordion" role="region" aria-label="Pistas del acertijo">
+          <!-- Pista 1 -->
+          <div class="riddle-item is-open">
+            <button
+              type="button"
+              class="riddle-trigger"
+              aria-expanded="true"
+              aria-controls="riddlePanel1"
+              data-step="1"
+            >
+              <span>1. El lugar</span>
+              <span class="riddle-chevron" aria-hidden="true">⌄</span>
+            </button>
+            <div class="riddle-panel" id="riddlePanel1">
+              <p class="riddle-panel__body">
+                No estoy en el Polo Norte ni debajo de un pino, no me detienen los kilómetros porque vivo latiendo en quién te ama.
+              </p>
+            </div>
+          </div>
+
+          <!-- Pista 2 -->
+          <div class="riddle-item">
+            <button
+              type="button"
+              class="riddle-trigger"
+              aria-expanded="false"
+              aria-controls="riddlePanel2"
+              data-step="2"
+            >
+              <span>2. El instante</span>
+              <span class="riddle-chevron" aria-hidden="true">⌄</span>
+            </button>
+            <div class="riddle-panel" id="riddlePanel2">
+              <p class="riddle-panel__body">
+                Desde que la viste por primera vez, desde el segundo en que te enamoraste, vivo en cada una de sus sonrisas, en cada enojo y cada sonrojo.
+              </p>
+            </div>
+          </div>
+
+          <!-- Pista 3 -->
+          <div class="riddle-item">
+            <button
+              type="button"
+              class="riddle-trigger"
+              aria-expanded="false"
+              aria-controls="riddlePanel3"
+              data-step="3"
+            >
+              <span>3. El dueño</span>
+              <span class="riddle-chevron" aria-hidden="true">⌄</span>
+            </button>
+            <div class="riddle-panel" id="riddlePanel3">
+              <p class="riddle-panel__body">
+                Vivo dentro de un lugar donde tú eres y serás el dueño siempre...
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="riddle-reveal-btn" id="page19RevealAll">
+          Leer el acertijo completo
+        </button>
+      </div>
+    </div>
+    </div>
+    </article>
+    
+    <!-- PÁGINA 20 -->
+     
+    <article class="page page--20" data-page="20" data-requires-interaction="true">
+      <div class="page__content text-center">
+        <p class="story__text page20-question">
+          Entonces mi súper todito todo todote, ya sabes la respuesta?
+        </p>
+        
+        <div class="story__slot" data-slot="page-20">
+      <div class="kid-flower-stage" id="page20FlowerStage">
+        <button
+          type="button"
+          class="kid-flower-btn"
+          id="page20KidBtn"
+          aria-pressed="false"
+          aria-label="Toca a la niña para recibir la flor"
+        >
+          <svg class="page20-kid-svg" viewBox="0 0 300 300" aria-hidden="true">
+            <defs>
+              <clipPath id="page20-eye-left-clip">
+                <path d="M 91.5 174 C 91.5 159, 96.5 152, 103.5 152 C 110.5 152, 115.5 159, 115.5 174 Q 103.5 168 91.5 174 Z" />
+              </clipPath>
+              <clipPath id="page20-eye-right-clip">
+                <path d="M 123.7 174 C 123.7 159, 128.7 152, 135.7 152 C 142.7 152, 147.7 159, 147.7 174 Q 135.7 168 123.7 174 Z" />
+              </clipPath>
+              <radialGradient id="page20MagicAura" cx="50%" cy="50%" r="55%">
+                <stop offset="0%" stop-color="#fff3b0" stop-opacity="0.72" />
+                <stop offset="55%" stop-color="#ff8fab" stop-opacity="0.25" />
+                <stop offset="100%" stop-color="#ff8fab" stop-opacity="0" />
+              </radialGradient>
+              <filter id="page20RoseGlow" x="-45%" y="-45%" width="190%" height="190%">
+                <feGaussianBlur stdDeviation="5" result="glow" />
+                <feMerge>
+                  <feMergeNode in="glow" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <circle class="page20-aura" cx="155" cy="175" r="118" fill="url(#page20MagicAura)" />
+
+            <g class="page20-kid-wrapper">
+              <!-- Pelo largo -->
+              <g class="kid-hair">
+                <path class="kid-hair__back" d="M 76 152 c -10 34 -21 82 -5 135 2 38 6 33 12 40 h 74 c 8 -16 9 -27 11 -8 6 -53 5 -101 -5 -135 -10 -28 -34 -40 -46 -40 s -36 12 -46 40 z" fill="#18181d" />
+                <path class="kid-hair__side-l" d="M 74 135 c -8 32 -9 76 -4 122 2 18 6 32 10 42 l 12 -3 c -5 -14 -8 -32 -9 -54 -2 -36 3 -72 9 -96 l -18 -11 z" fill="#1f1f26" />
+                <path class="kid-hair__side-r" d="M 159 135 c 8 32 9 76 4 122-2 18-6 32-10 42l-12-3c5-14 8-32 9-54 2-36-3-72-9-96l18-11z" fill="#1f1f26" />
+              </g>
+
+              <!-- blusa -->
+              <path class="page20-shirt-simple" d="M55 304c3-54 26-84 64-84s61 30 64 84z" fill="#fd4045" />
+
+              <!-- Cuello -->
+              <path d="M128 228.2c0 4.5-6.7 5.7-12.2 5.7s-12.2-1.6-12.2-5.7v-20.6H128v20.6z" fill="#f8d9be" />
+              <path d="M128 221.1s-6.7 1.6-12.2 1.6-12.2-1.5-12.2-1.5v-24.8H128v24.7z" fill="#e8c3a3" />
+
+              <!-- Cabeza y orejas -->
+              <path class="kid-skin" d="M159.7 160.3c0 33.5-12.2 60.5-40.4 60.5-27.7 0-50-27.1-50-60.7s28.1-36.4 46.4-36.4c23.9-.1 44 3 44 36.6z" fill="#f8d9be" />
+              <g class="kid-ears">
+                <ellipse class="kid-ear kid-ear--left" cx="70.5" cy="168" rx="6.5" ry="10" fill="#f8d9be" />
+                <ellipse class="kid-ear kid-ear--right" cx="159.5" cy="168" rx="6.5" ry="10" fill="#f8d9be" />
+              </g>
+
+              <!-- Ojos iniciales -->
+              <g class="kid-eyes kid-eyes--intro">
+                <path d="M 91.5 174 C 91.5 159, 96.5 152, 103.5 152 C 110.5 152, 115.5 159, 115.5 174 Q 103.5 168 91.5 174 Z" fill="#fff" />
+                <g clip-path="url(#page20-eye-left-clip)">
+                  <circle cx="106.2" cy="165" r="7.2" fill="#18181d" />
+                  <circle cx="107.8" cy="163.5" r="3.2" fill="#fff" />
+                  <circle cx="104.4" cy="166.8" r="1.1" fill="#fff" />
+                </g>
+                <path d="M 123.7 174 C 123.7 159, 128.7 152, 135.7 152 C 142.7 152, 147.7 159, 147.7 174 Q 135.7 168 123.7 174 Z" fill="#fff" />
+                <g clip-path="url(#page20-eye-right-clip)">
+                  <circle cx="133.2" cy="165" r="7.2" fill="#18181d" />
+                  <circle cx="131.8" cy="162.5" r="3.2" fill="#fff" />
+                  <circle cx="135.2" cy="166.8" r="1.1" fill="#fff" />
+                </g>
+              </g>
+
+              <!-- Ojos -->
+              <g class="kid-eyes kid-eyes--happy">
+                <path d="M93 166 Q103.5 155 114 166" fill="none" stroke="#18181d" stroke-width="1.8" stroke-linecap="round" />
+                <path d="M125 166 Q135.5 155 146 166" fill="none" stroke="#18181d" stroke-width="1.8" stroke-linecap="round" />
+              </g>
+
+              <!-- Fleco -->
+              <g class="kid-hair__bangs">
+                <path class="kid-hair__bangs-main" d="M 116 107 C 88 107, 69 127, 69 164 C 69 176, 71 195, 73 212 C 74 218, 76 218, 77 212 C 80 190, 92 158, 108 139 C 105 143, 100 147, 96 149 C 93 151, 94 153, 97 153 C 103 152, 109 150, 114 147 C 120 142, 126 138, 128 135 C 129 140, 121 148, 115 153 C 113 155, 114 158, 117 158 C 132 158, 144 150, 151 144 C 150 150, 153 158, 160 196 C 163 158, 163 144, 159 130 C 152 114, 136 107, 116 107 Z" fill="#1f1f26" />
+                <path class="kid-hair__bang-strand-l" d="M 76 132 C 60 185, 72 245, 78 278 L 84 297 C 80 245, 81 185, 85 144 Z" fill="#1f1f26" />
+              </g>
+
+              <!-- Cejas, mejillas y nariz -->
+              <g class="kid-brows">
+                <path class="kid-brow kid-brow--left" d="M93 148c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round" />
+                <path class="kid-brow kid-brow--right" d="M129 148c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round" />
+              </g>
+              <g class="kid-cheeks">
+                <ellipse cx="93.2" cy="183.2" rx="9.5" ry="8.1" fill="#ec544386" />
+                <ellipse cx="145" cy="183.2" rx="8.8" ry="8.1" fill="#ec544386" />
+              </g>
+              <g class="kid-nose">
+                <path d="M126.5 181c0-2.1-3.2-3.7-7.1-3.6s-7 1.8-7 3.8c.1 2.1 14.2 1.9 14.1-.2z" fill="#d3bfae" />
+              </g>
+
+              <!-- Boca inicial -->
+              <g class="kid-mouth kid-mouth--intro">
+                <path d="M 109.5 195.5 Q 119.6 202.5 129.7 195.5" fill="none" stroke="#824547" stroke-width="0.9" stroke-linecap="round" />
+              </g>
+              <g class="kid-mouth kid-mouth--happy">
+                <path d="M 108.5 196.5 Q 114.0 202.5 119.6 197.2 Q 125.2 202.5 130.7 196.5" fill="none" stroke="#824547" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+              </g>
+
+              <!-- Manitas al revelar -->
+              <g class="page20-revealed-hands">
+                <!-- Manga y mano izquierda -->
+                <path d="M 73.7 254.9h12l4.1 46-11.5.1c-.1.1-4.2-32.4-4.6-46.1" fill="#f8d9be" />
+                <path d="M78.5 300.5c-1.8 4.2.4 9.2 4.6 10.8 4 1.5 8.8-.5 10.7-4.3 1.7-3.4.6-7.6-2.4-9.7-2.7-1.9-6.6-1.6-9.3.6" fill="#f8d9be" />
+
+                <!-- Brazo derecho -->
+                <path d="M 152 246 C 178 260, 192 248, 198 224" fill="none" stroke="#e8c3a3" stroke-width="15" stroke-linecap="round" />
+
+                <!-- blusa 2 -->
+                <path class="kid-shirt page20-shirt-full" d="M81.4 254.9H70.9c0-19.4 16.3-29.2 25.6-30.4h37.4c16.1 0 32.4 17.7 33.3 19.2-2 1.7-9.1 13-8.2 17.7.1.5-11.2-1.3-12-1.8-.7 1.2 1.1 41.6 1.1 41.6l-66.4-1.1-.3-45.2z" fill="#fd4045" />
+
+                <!-- Confeti -->
+              <g class="page20-confetti" aria-hidden="true">
+                <circle class="p20-piece p20-piece--1" cx="175" cy="112" r="5" fill="#ffd166" />
+                <ellipse class="p20-piece p20-piece--2" cx="206" cy="96" rx="6.5" ry="3.2" fill="#ffe699" />
+                <rect class="p20-piece p20-piece--3" x="148" y="94" width="8" height="4.5" rx="1.5" fill="#f4b41a" />
+                <circle class="p20-piece p20-piece--4" cx="244" cy="93" r="4.8" fill="#fff3b0" />
+                <ellipse class="p20-piece p20-piece--5" cx="124" cy="85" rx="7" ry="3" fill="#ffcf56" />
+                <circle class="p20-piece p20-piece--6" cx="264" cy="144" r="5.5" fill="#ffd166" />
+                <rect class="p20-piece p20-piece--7" x="84" y="108" width="7.5" height="4" rx="1.5" fill="#fff0b3" />
+                <circle class="p20-piece p20-piece--8" cx="228" cy="122" r="3.4" fill="#ffe082" />
+                <circle class="p20-piece p20-piece--9" cx="164" cy="132" r="3.2" fill="#fff7cc" />
+                <rect class="p20-piece p20-piece--10" x="192" y="76" width="6" height="3.5" rx="1.2" fill="#f7c948" />
+
+                <!-- Estrellas doradas -->
+                <polygon class="p20-piece p20-piece--star p20-piece--11" points="186,102 189,109 197,109 191,114 193,121 186,117 179,121 181,114 175,109 183,109" fill="#fff3b0" />
+                <polygon class="p20-piece p20-piece--star p20-piece--12" points="234,82 236.5,88 243,88 238,92 240,98 234,94.5 228,98 230,92 225,88 231.5,88" fill="#ffd166" />
+                <polygon class="p20-piece p20-piece--star p20-piece--13" points="118,104 120.5,110 127,110 122,114 124,120 118,116.5 112,120 114,114 109,110 115.5,110" fill="#fff8d6" />
+                <polygon class="p20-piece p20-piece--star p20-piece--14" points="256,122 258.5,127.5 264.5,127.5 259.5,131 261.5,137 256,133.5 250.5,137 252.5,131 247.5,127.5 253.5,127.5" fill="#ffe082" />
+                <polygon class="p20-piece p20-piece--star p20-piece--15" points="198,136 200,141 205.5,141 201,144.5 202.8,150 198,146.8 193.2,150 195,144.5 190.5,141 196,141" fill="#fff3b0" />
+              </g>
+                <!-- Rosa mágica -->
+                <g class="page20-magic-rose" filter="url(#page20RoseGlow)">
+                  <image
+                    class="page20-rose-img"
+                    href="img/rosa1.png"
+                    x="156"
+                    y="122"
+                    width="96"
+                    height="120"
+                    preserveAspectRatio="xMidYMid meet"
+                  />
+                </g>
+
+                <!-- Manita derecha -->
+                <path d="M 210.6 218.4c 1.7 6.3-.7 14.9-6.4 16.2-5.7 1.3-11.9-1.5-13.6-7.8s2.9-15.2 8.8-14.5c6.1.7 10.3 2.7 11.2 6.1z" fill="#f8d9be" />
+              </g>
+            </g>
+          </svg>
+        </button>
+
+        <p class="page20-answer-msg" id="page20AnswerMsg" aria-live="polite">
+          Uyyyy si adivinaste, que lindo eres!!!!
+        </p>
+      </div>
+    </div>
+    </div>
+    </article>
+    
+    <!-- PÁGINA 21 -->
+     
+    <article class="page page--21" data-page="21" data-requires-interaction="true">
+      <div class="page__content text-center">
+        <p class="story__text page21-copy">
+          ¡Lo lograste amor! Mira cómo floreció con tu toque... <br>Esta flor es como nuestro amor: no importa cuántos kilómetros nos separen ni el frío de diciembre, jamás se va a marchitar porque tú la cuidas desde lejos. <br> Tómala mi amor...
+        </p>
+
+    <!-- dandole la flor -->
+    <div class="story__slot" data-slot="page-21">
+      <div class="kid-gift-stage" id="page21GiftStage">
+        <button
+          type="button"
+          class="kid-gift-btn"
+          id="page21KidBtn"
+          aria-pressed="false"
+          aria-label="Toca a la niña para recibir la flor"
+        >
+          <span class="cuento-destello cuento-destello--page21" aria-hidden="true"></span>
+
+          <svg class="page21-kid-svg" viewBox="0 0 300 300" aria-hidden="true">
+            <defs>
+              <radialGradient id="page21GiftAura" cx="50%" cy="50%" r="55%">
+                <stop offset="0%" stop-color="#fff3b0" stop-opacity="0.72" />
+                <stop offset="55%" stop-color="#ff8fab" stop-opacity="0.24" />
+                <stop offset="100%" stop-color="#ff8fab" stop-opacity="0" />
+              </radialGradient>
+              <filter id="page21RoseGlow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="6.5" result="glow" />
+                <feMerge>
+                  <feMergeNode in="glow" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <circle class="page21-aura" cx="165" cy="170" r="122" fill="url(#page21GiftAura)" />
+
+            <g class="page21-kid-wrapper">
+              <!-- Pelo largo -->
+              <g class="kid-hair">
+                <path class="kid-hair__back" d="M 76 152 c -10 34 -21 82 -5 135 2 38 6 33 12 40 h 74 c 8 -16 9 -27 11 -8 6 -53 5 -101 -5 -135 -10 -28 -34 -40 -46 -40 s -36 12 -46 40 z" fill="#18181d" />
+                <path class="kid-hair__side-l" d="M 74 135 c -8 32 -9 76 -4 122 2 18 6 32 10 42 l 12 -3 c -5 -14 -8 -32 -9 -54 -2 -36 3 -72 9 -96 l -18 -11 z" fill="#1f1f26" />
+                <path class="kid-hair__side-r" d="M 159 135 c 8 32 9 76 4 122-2 18-6 32-10 42l-12-3c5-14 8-32 9-54 2-36-3-72-9-96l18-11z" fill="#1f1f26" />
+              </g>
+
+              <!-- Cuello -->
+              <path d="M128 228.2c0 4.5-6.7 5.7-12.2 5.7s-12.2-1.6-12.2-5.7v-20.6H128v20.6z" fill="#f8d9be" />
+              <path d="M128 221.1s-6.7 1.6-12.2 1.6-12.2-1.5-12.2-1.5v-24.8H128v24.7z" fill="#e8c3a3" />
+
+              <!-- Cabeza y orejas -->
+              <path class="kid-skin" d="M159.7 160.3c0 33.5-12.2 60.5-40.4 60.5-27.7 0-50-27.1-50-60.7s28.1-36.4 46.4-36.4c23.9-.1 44 3 44 36.6z" fill="#f8d9be" />
+              <g class="kid-ears">
+                <ellipse class="kid-ear kid-ear--left" cx="70.5" cy="168" rx="6.5" ry="10" fill="#f8d9be" />
+                <ellipse class="kid-ear kid-ear--right" cx="159.5" cy="168" rx="6.5" ry="10" fill="#f8d9be" />
+              </g>
+
+              <!-- Ojitos -->
+              <g class="kid-eyes kid-eyes--happy">
+                <path d="M93 166 Q103.5 155 114 166" fill="none" stroke="#18181d" stroke-width="1.8" stroke-linecap="round" />
+                <path d="M125 166 Q135.5 155 146 166" fill="none" stroke="#18181d" stroke-width="1.8" stroke-linecap="round" />
+              </g>
+
+              <!-- Fleco -->
+              <g class="kid-hair__bangs">
+                <path class="kid-hair__bangs-main" d="M 116 107 C 88 107, 69 127, 69 164 C 69 176, 71 195, 73 212 C 74 218, 76 218, 77 212 C 80 190, 92 158, 108 139 C 105 143, 100 147, 96 149 C 93 151, 94 153, 97 153 C 103 152, 109 150, 114 147 C 120 142, 126 138, 128 135 C 129 140, 121 148, 115 153 C 113 155, 114 158, 117 158 C 132 158, 144 150, 151 144 C 150 150, 153 158, 160 196 C 163 158, 163 144, 159 130 C 152 114, 136 107, 116 107 Z" fill="#1f1f26" />
+                <path class="kid-hair__bang-strand-l" d="M 76 132 C 60 185, 72 245, 78 278 L 84 297 C 80 245, 81 185, 85 144 Z" fill="#1f1f26" />
+              </g>
+
+              <!-- Cejas, mejillas y nariz -->
+              <g class="kid-brows">
+                <path class="kid-brow kid-brow--left" d="M93 148c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round" />
+                <path class="kid-brow kid-brow--right" d="M129 148c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="2.4" stroke-linecap="round" />
+              </g>
+              <g class="kid-cheeks">
+                <ellipse cx="93.2" cy="183.2" rx="9.5" ry="8.1" fill="#ec544386" />
+                <ellipse cx="145" cy="183.2" rx="8.8" ry="8.1" fill="#ec544386" />
+              </g>
+              <g class="kid-nose">
+                <path d="M126.5 181c0-2.1-3.2-3.7-7.1-3.6s-7 1.8-7 3.8c.1 2.1 14.2 1.9 14.1-.2z" fill="#d3bfae" />
+              </g>
+
+              <!-- Boca feliz -->
+              <g class="kid-mouth kid-mouth--happy">
+                <path d="M 108.5 196.5 Q 114.0 202.5 119.6 197.2 Q 125.2 202.5 130.7 196.5" fill="none" stroke="#824547" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+              </g>
+
+              <!-- Manitas (brazo y mano izquierda) -->
+              <g class="page21-hands">
+                <path d="M 73.7 254.9h12l4.1 46-11.5.1c-.1.1-4.2-32.4-4.6-46.1" fill="#f8d9be" />
+                <path d="M78.5 300.5c-1.8 4.2.4 9.2 4.6 10.8 4 1.5 8.8-.5 10.7-4.3 1.7-3.4.6-7.6-2.4-9.7-2.7-1.9-6.6-1.6-9.3.6" fill="#f8d9be" />
+                <path d="M 152 246 C 178 260, 192 248, 198 224" fill="none" stroke="#e8c3a3" stroke-width="15" stroke-linecap="round" />
+              </g>
+
+              <!-- blusa -->
+              <path class="kid-shirt" d="M81.4 254.9H70.9c0-19.4 16.3-29.2 25.6-30.4h37.4c16.1 0 32.4 17.7 33.3 19.2-2 1.7-9.1 13-8.2 17.7.1.5-11.2-1.3-12-1.8-.7 1.2 1.1 41.6 1.1 41.6l-66.4-1.1-.3-45.2z" fill="#fd4045" />
+
+              <!-- Rosa mágica -->
+              <g class="page21-gift-rose-wrap" filter="url(#page21RoseGlow)">
+                <image
+                  class="page21-rose-img page21-rose-img--1"
+                  href="img/rosa1.png"
+                  x="156"
+                  y="112"
+                  width="96"
+                  height="112"
+                  preserveAspectRatio="xMidYMid meet"
+                />
+                <image
+                  class="page21-rose-img page21-rose-img--2"
+                  href="img/rosa2.png"
+                  x="156"
+                  y="112"
+                  width="96"
+                  height="112"
+                  preserveAspectRatio="xMidYMid meet"
+                />
+              </g>
+
+              <!-- Manita -->
+              <path
+                class="page21-hand-circle"
+                d="M 210.6 213.4c 1.7 6.3-.7 14.9-6.4 16.2-5.7 1.3-11.9-1.5-13.6-7.8s2.9-15.2 8.8-14.5c6.1.7 10.3 2.7 11.2 6.1z"
+                fill="#f8d9be"
+              />
+            </g>
+          </svg>
+        </button>
+
+        <p class="page21-gift-note" id="page21GiftNote" aria-live="polite">
+          Es toda tuya, igual que mi corazón y toda yo.
+        </p>
+      </div>
+    </div>
+    </div>
+    </article>
+    
+    <!-- PÁGINA 22 -->
+     
+    <article class="page page--22" data-page="22" data-requires-interaction="true">
+      <div class="page__content text-center">
+        <p class="story__text page22-copy">
+          Al final, entre sustos, el globo que se reventó, el helado que te comiste, Lagartin y sus lindas pistas, la aventura valió la pena porque encontramos el regalo más lindo de todos:
+          <br>
+          <span class="page22-after-br" id="page22AfterBr"> <br> ¡Un amor que cruza cualquier distancia!</span>
+        </p>
+
+    <!-- el y yo flor más flor magica -->
+    <div class="story__slot" data-slot="page-22">
+      <button
+        type="button"
+        class="reunion-stage"
+        id="page22ReunionBtn"
+        aria-pressed="false"
+        aria-label="Toca el centro para acercarlos y ver el resto del mensaje"
+      >
+        <span class="cuento-destello cuento-destello--page22" aria-hidden="true"></span>
+
+        <svg class="reunion-svg" viewBox="0 0 420 260" aria-hidden="true">
+          <defs>
+            <radialGradient id="p22RoseAura" cx="50%" cy="50%" r="55%">
+              <stop offset="0%" stop-color="#fff3b0" stop-opacity="0.88" />
+              <stop offset="55%" stop-color="#ff7597" stop-opacity="0.34" />
+              <stop offset="100%" stop-color="#ff7597" stop-opacity="0" />
+            </radialGradient>
+            <filter id="p22Glow" x="-45%" y="-45%" width="190%" height="190%">
+              <feGaussianBlur stdDeviation="5.5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+            <clipPath id="p22BoyEyeL">
+              <path d="M 92 101 H 112 V 117 Q 102 110 92 117 Z" />
+            </clipPath>
+            <clipPath id="p22BoyEyeR">
+              <path d="M 128 101 H 148 V 117 Q 138 110 128 117 Z" />
+            </clipPath>
+            <clipPath id="p22GirlEyeL">
+              <path d="M 56 116 C 56 103, 61 98, 67.5 98 C 74 98, 79 103, 79 116 Q 67.5 111 56 116 Z" />
+            </clipPath>
+            <clipPath id="p22GirlEyeR">
+              <path d="M 99 116 C 99 103, 104 98, 110.5 98 C 117 98, 122 103, 122 116 Q 110.5 111 99 116 Z" />
+            </clipPath>
+          </defs>
+
+          <circle class="p22-aura" cx="210" cy="148" r="78" fill="url(#p22RoseAura)" />
+          <g class="p22-rose-wrap">
+            <image
+              class="p22-rose-img"
+              href="img/rosa1.png"
+              x="140"
+              y="63"
+              width="160"
+              height="160"
+              preserveAspectRatio="xMidYMid meet"
+              filter="url(#p22Glow)"
+            />
+          </g>
+
+          <!-- Corazones  -->
+          <g class="p22-hearts" fill="#ff4d6d">
+            <path class="p22-heart p22-heart--1" d="M210 72c0-6 9-6 9 0 0 6-9 11-9 11s-9-5-9-11c0-6 9-6 9 0z" />
+            <path class="p22-heart p22-heart--2" d="M184 90c0-4.5 7-4.5 7 0 0 4.5-7 8.5-7 8.5s-7-4-7-8.5c0-4.5 7-4.5 7 0z" fill="#ff8fab" />
+            <path class="p22-heart p22-heart--3" d="M236 90c0-4.5 7-4.5 7 0 0 4.5-7 8.5-7 8.5s-7-4-7-8.5c0-4.5 7-4.5 7 0z" fill="#fff3b0" />
+          </g>
+
+          <!-- V -->
+          <g class="p22-boy" transform="translate(18, 38) scale(0.82)">
+            <path class="boy-shirt" d="M64 213c2-33 19-50 56-50s54 17 56 50z" fill="#dc143c" />
+            <rect x="106" y="152" width="28" height="24" rx="10" fill="#d4a77c" />
+            <path d="M74 114c0-25 20-43 46-43s46 18 46 43c0 27-18 49-46 49s-46-22-46-49z" fill="#e8c096" />
+            <ellipse cx="73" cy="115" rx="7" ry="11" fill="#e8c096" />
+            <ellipse cx="167" cy="115" rx="7" ry="11" fill="#e8c096" />
+
+            <!-- Orejitas -->
+            <g class="boy-hair-ear-left-1" transform="translate(2, 7)">
+              <path class="boy-hair" d="M 82 72 C 70 81 61 88 58.2 93.5 C 57.5 95.2 58.5 96.8 60.5 97.2 C 67.5 98.8 74 101.5 80 105 Z" fill="#18181d" />
+            </g>
+            <g class="boy-hair-ear-left-2" transform="translate(4, -2)">
+              <path class="boy-hair" d="M 65 98 Q 68 103 76 125 Q 82 110 83 94 Z" fill="#18181d" />
+            </g>
+            <g class="boy-hair-ear-right-1" transform="translate(10, 5)">
+              <path class="boy-hair" d="M 148 72 Q 162 80 172 93 Q 160 97 150 105 Z" fill="#18181d" />
+            </g>
+            <g class="boy-hair-ear-right-2" transform="translate(4, -1)">
+              <path class="boy-hair" d="M 165 98 Q 162 113 154 125 Q 148 110 147 94 Z" fill="#18181d" />
+            </g>
+
+            <!-- Cejas -->
+            <path d="M93 97c4-3 10-3 14 0M133 97c4-3 10-3 14 0" fill="none" stroke="#18181d" stroke-width="3.2" stroke-linecap="round" />
+
+            <!-- Mejillas -->
+            <ellipse cx="92" cy="122" rx="8" ry="5.5" fill="#ec544386" />
+            <ellipse cx="148" cy="122" rx="8" ry="5.5" fill="#ec544386" />
+
+            <!-- Ojos -->
+            <g class="p22-eyes p22-eyes--front">
+              <g clip-path="url(#p22BoyEyeL)">
+                <circle cx="102" cy="112" r="9.5" fill="#fff" />
+                <circle cx="102" cy="112" r="5.2" fill="#141418" />
+                <circle cx="100.1" cy="110.2" r="1.7" fill="#fff" />
+              </g>
+              <g clip-path="url(#p22BoyEyeR)">
+                <circle cx="138" cy="112" r="9.5" fill="#fff" />
+                <circle cx="138" cy="112" r="5.2" fill="#141418" />
+                <circle cx="136.1" cy="110.2" r="1.7" fill="#fff" />
+              </g>
+            </g>
+
+            <!-- Ojos -->
+            <g class="p22-eyes p22-eyes--closed">
+              <path d="M93 111 Q102 118 111 111" fill="none" stroke="#18181d" stroke-width="3" stroke-linecap="round" />
+              <path d="M129 111 Q138 118 147 111" fill="none" stroke="#18181d" stroke-width="3" stroke-linecap="round" />
+            </g>
+
+            <!-- mechón principal -->
+            <path class="boy-bang-lock" transform="translate(-29, -6)" d="M 96 86 C 103 97 111 106 118 112 C 120 113 122 112 121 109 C 118 99 116 90 115 83 Z" fill="#18181d" />
+
+            <g class="boy-bang-extra-tip" transform="translate(-35, -20)">
+              <path class="boy-bang-lock" d="M 146 84 C 133 88 125 94 117 111 C 115.8 113.5 117.5 115.2 120 113.8 C 129 108 139 101 148 93 Z" fill="#18181d" />
+            </g>
+
+            <g class="boy-bang-extra-tip" transform="translate(-26, -17)">
+              <path class="boy-bang-lock" d="M 146 84 C 133 88 125 94 117 111 C 115.8 113.5 117.5 115.2 120 113.8 C 129 108 139 101 148 93 Z" fill="#18181d" />
+            </g>
+
+            <g class="boy-bang-extra-tip" transform="translate(8, -20)">
+              <path class="boy-bang-lock" d="M 146 84 C 133 88 125 94 117 111 C 115.8 113.5 117.5 115.2 120 113.8 C 129 108 139 101 148 93 Z" fill="#18181d" />
+            </g>
+
+            <g class="boy-bang-extra-tip" transform="translate(-10, -18)">
+              <path class="boy-bang-lock" d="M 146 84 C 133 88 125 94 117 111 C 115.8 113.5 117.5 115.2 120 113.8 C 129 108 139 101 148 93 Z" fill="#18181d" />
+            </g>
+
+            <g class="boy-bang-small-left" transform="translate(25, -5)">
+              <path class="boy-bang-lock" d="M 141 85 C 132 87 128 94 123 99 C 122 100 123 102 125 102 C 132 100 138 97 143 93 Z" fill="#18181d" />
+            </g>
+
+            <g class="boy-bang-small-left" transform="translate(19, 1)">
+              <path class="boy-bang-lock" d="M 141 85 C 132 87 128 94 123 99 C 122 100 123 102 125 102 C 132 100 138 97 143 93 Z" fill="#18181d" />
+            </g>
+
+            <g class="boy-bang-extra-tip" transform="translate(15, -13)">
+              <path class="boy-bang-lock" d="M 146 84 C 133 88 125 94 117 111 C 115.8 113.5 117.5 115.2 120 113.8 C 129 108.5 139 101.5 148 93 Z" fill="#18181d" />
+            </g>
+
+            <!-- oreja izquierda -->
+            <g class="boy-hair-ear-left-1" transform="translate(2, 7)">
+              <path class="boy-hair" d="M 82 72 C 70 81 61 88 58.2 93.5 C 57.5 95.2 58.5 96.8 60.5 97.2 C 67.5 98.8 74 101.5 80 105 Z" fill="#18181d" />
+            </g>
+
+            <g class="boy-hair-ear-left-2" transform="translate(4, -2)">
+              <path class="boy-hair" d="M 65 98 Q 68 103 76 125 Q 82 110 83 94 Z" fill="#18181d" />
+            </g>
+
+            <g class="boy-hair-ear-left-3" transform="translate(5, -9)">
+              <path class="boy-hair" d="M 82 72 Q 68 80 58 93 Q 70 97 80 105 Z" fill="#18181d" />
+            </g>
+
+            <!-- oreja derecha -->
+            <g class="boy-hair-ear-right-1" transform="translate(10, 5)">
+              <path class="boy-hair" d="M 148 72 Q 162 80 172 93 Q 160 97 150 105 Z" fill="#18181d" />
+            </g>
+
+            <g class="boy-hair-ear-right-2" transform="translate(4, -1)">
+              <path class="boy-hair" d="M 165 98 Q 162 113 154 125 Q 148 110 147 94 Z" fill="#18181d" />
+            </g>
+
+            <g class="boy-hair-ear-right-3" transform="translate(6, -9)">
+              <path class="boy-hair" d="M 148 72 Q 162 80 172 93 Q 160 97 150 105 Z" fill="#18181d" />
+            </g>
+
+            <!-- flequito base -->
+            <g class="boy-hair-group" transform="translate(120 82) scale(0.68) translate(-99 -88)">
+              <path class="boy-hair" d="M 155.1 75.5 C 167.2 70.5 165.4 50.5 165.4 50.5 C 146.2 58.2 135.4 50.8 135.4 50.8 C 133.8 40.5 139.2 28.5 139.2 28.5 C 125.6 28.5 109.2 43.8 109.2 43.8 C 101.0 46.8 102.6 25.0 102.6 25.0 C 102.6 25.0 89.2 25.0 79.2 46.8 C 79.2 46.8 68.8 42.8 56.2 28.5 C 56.2 28.5 48.8 46.8 56.2 58.2 C 56.2 58.2 37.5 49.5 27.2 62.5 C 27.2 62.5 32.1 73.5 43.6 75.8 C 43.6 75.8 20.8 91.5 43.6 138.5 L 43.6 102.3 C 43.6 99.7 44.3 97.1 45.2 94.8 C 48.8 86.0 59.3 82.4 68.5 85.7 C 73.4 87.3 82.6 89.3 99.3 89.3 C 116.0 89.3 125.2 87.3 130.1 85.7 C 139.3 82.4 149.8 86.0 153.4 94.8 C 154.3 97.1 155.1 99.7 155.1 102.3 L 155.1 138.0 C 177.8 92.5 155.1 75.5 155.1 75.5 Z" fill="#18181d" />
+              <path class="boy-hair-shade" d="M 155.1 76.2 C 167.2 71.6 164.9 53.3 164.9 53.3 C 162.6 54.3 160.6 54.9 158.3 55.3 C 158.7 60.2 158.0 72.3 148.5 76.2 Z" fill="#2c2f3a" />
+              <path class="boy-hair-shade" d="M 135.4 50.8 C 133.8 40.5 139.2 28.5 139.2 28.5 C 135.2 29.0 132.0 31.5 129.8 34.5 C 131.5 39.8 131.0 46.2 127.8 52.0 C 131.0 51.4 133.5 51.0 135.4 50.8 Z" fill="#2c2f3a" />
+              <path class="boy-bang-shade" d="M 50.0 76.2 C 38.5 73.6 33.6 63.1 33.6 63.1 C 36.9 59.2 41.1 57.2 45.7 56.9 C 39.5 56.2 32.3 56.9 27.3 63.1 C 27.3 63.1 32.2 73.9 43.7 76.2 Z" fill="#323642" />
+            </g>
+
+            <!-- Nariz -->
+            <path d="M126 122c0-1.6-2.4-2.8-5.2-2.7s-5.2 1.3-5.2 2.9c.1 1.5 10.5 1.4 10.4-.2z" fill="#c7996e" />
+
+            <!-- Boca -->
+            <path class="p22-mouth p22-mouth--front" d="M107 136 Q120 147 133 136" fill="none" stroke="#824547" stroke-width="2.2" stroke-linecap="round" />
+            <path class="p22-mouth p22-mouth--hug" d="M111 138 Q120 145 129 138" fill="none" stroke="#824547" stroke-width="2.1" stroke-linecap="round" />
+          </g>
+
+          <!-- M-->
+          <g class="p22-girl" transform="translate(262, 38) scale(0.82)">
+            <!-- Pelo largo -->
+            <g transform="translate(8, 0)">
+              <path class="kid-hair__back" d="M32 98 c -8 34-12 78-2 128h104c10-50 6-94-2-128-10-26-28-38-50-38s-40 12-50 38z" fill="#18181d" />
+              <path class="kid-hair__side-l" d="M40 98c-9 32-12 72-4 118l11-3c-5-34-3-68 5-96z" fill="#1f1f26" />
+            </g>
+            <path class="girl-shirt" d="M34 213c2-33 22-50 56-50s54 17 56 50z" fill="#dc143c" />
+            <rect x="78" y="152" width="24" height="22" rx="9" fill="#e8c3a3" />
+            <path d="M48 114c0-25 19-43 42-43s42 18 42 43c0 27-17 49-42 49s-42-22-42-49z" fill="#f8d9be" />
+            <ellipse cx="47" cy="116" rx="6.5" ry="10" fill="#f8d9be" />
+            <ellipse cx="133" cy="116" rx="6.5" ry="10" fill="#f8d9be" />
+
+            <!-- Cejas -->
+            <path d="M60 95c4-2.5 10-2.5 14 0M106 95c4-2.5 10-2.5 14 0" fill="none" stroke="#18181d" stroke-width="2.2" stroke-linecap="round" />
+
+            <!-- Mejillas -->
+            <ellipse cx="67" cy="126" rx="8" ry="5.5" fill="#ec544386" />
+            <ellipse cx="113" cy="126" rx="8" ry="5.5" fill="#ec544386" />
+
+            <!-- Ojos -->
+            <g class="p22-eyes p22-eyes--front">
+              <g clip-path="url(#p22GirlEyeL)">
+                <path d="M56 116 C 56 103, 61 98, 67.5 98 C 74 98, 79 103, 79 116 Q 67.5 111 56 116 Z" fill="#fff" />
+                <circle cx="69" cy="109" r="5.4" fill="#18181d" />
+                <circle cx="70.5" cy="107.4" r="1.9" fill="#fff" />
+              </g>
+              <g clip-path="url(#p22GirlEyeR)">
+                <path d="M99 116 C 99 103, 104 98, 110.5 98 C 117 98, 122 103, 122 116 Q 110.5 111 99 116 Z" fill="#fff" />
+                <circle cx="109" cy="109" r="5.4" fill="#18181d" />
+                <circle cx="107.5" cy="107.4" r="1.9" fill="#fff" />
+              </g>
+            </g>
+
+            <!-- Ojos -->
+            <g class="p22-eyes p22-eyes--closed">
+              <path d="M58 111 Q67.5 118 77 111" fill="none" stroke="#18181d" stroke-width="2.6" stroke-linecap="round" />
+              <path d="M101 111 Q110.5 118 120 111" fill="none" stroke="#18181d" stroke-width="2.6" stroke-linecap="round" />
+            </g>
+
+            <!-- Fleco -->
+            <path class="kid-hair__bangs-main" d="M 88 55
+              C 60 55, 44 76, 44 114
+              C 44 126, 46 144, 48 160
+              C 50 165, 53 164, 54 158
+              C 28 116, 70 106, 84 89
+              C 82 94, 78 98, 74 100
+              C 72 102, 74 104, 77 103
+              C 83 101, 89 98, 94 94
+              C 100 89, 105 85, 107 83
+              C 108 88, 101 96, 95 101
+              C 94 103, 96 105, 99 105
+              C 113 104, 123 96, 129 90
+              C 117 78, 132 114, 137 180
+              C 140 112, 139 95, 134 80
+              C 126 63, 108 55, 88 55 Z" fill="#1f1f26" />
+            <path class="kid-hair__bang-strand-l" d="M 56 84 C 34 128, 41 182, 48 214 L 54 222 C 50 180, 50 132, 55 96 Z" fill="#1f1f26" />
+
+            <!-- Nariz -->
+            <path d="M95 123c0-1.6-2.2-2.7-4.8-2.6s-4.8 1.2-4.8 2.8c.1 1.5 9.7 1.3 9.6-.2z" fill="#d3bfae" />
+
+            <!-- Boca -->
+            <path class="p22-mouth p22-mouth--front" d="M79 138 Q84.5 144 90 139 Q95.5 144 101 138" fill="none" stroke="#824547" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            <path class="p22-mouth p22-mouth--hug" d="M82 138 Q90 145 98 138" fill="none" stroke="#824547" stroke-width="2" stroke-linecap="round" />
+          </g>
+
+          <g class="p22-love-text-wrap" aria-hidden="true">
+            <text class="p22-love-text" x="0" y="4" text-anchor="middle">Te amo!</text>
+          </g>
+        </svg>
+
+        <span class="reunion-hint" id="page22Hint">Tú y Yo</span>
+      </button>
+    </div>
+    </div>
+    </article>
+    
+    <!-- PÁGINA 23 -->
+     
+    <article class="page page--23" data-page="23" data-requires-interaction="true">
+      <div class="page__content text-center">
+        <p class="story__text page23-copy">
+          <span class="page23-copy-first">
+            Y colorín colorado, este cuento apenas comienza... <br> Porque la distancia no decide lo que siento, y este pedacito de mí ya es tuyo y lo será por siempre.
+          </span>
+          <span class="page23-copy-second">
+            <br> ¡Feliz Fin de año mi amor! <br>Gracias por ser lo mejor de mi año y de mi vida.
+          </span>
+        </p>
+        
+        <!-- imágenes -->
+         
+        <div class="story__slot" data-slot="page-23">
+          <button
+          type="button"
+          class="page23-toggle-btn"
+          id="page23ToggleBtn"
+          aria-pressed="false"
+          aria-label="Toca la imagen para cambiarla">
+          <span class="cuento-destello cuento-destello--page23" aria-hidden="true"></span>
+
+          <span class="page23-frame">
+            <img class="page23-img page23-img--first" src="img/tiempo.png" alt="El tiempo pasando" />
+            <img class="page23-img page23-img--second" src="img/tú.png" alt="Tú, lo mejor de mi vida" />
+          </span>
+          </button>
+        </div>
+      </div>
+    </article>
+    
+    <!-- PÁGINA 24 -->
+     
+    <article class="page page--24" data-page="24" data-requires-interaction="false">
+      <div class="page__content text-center">
+        <p class="story__text page24-copy">
+          Te amOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOooo♡ con toda mi alma, corazón y nunca olvides que tú ...
+    </p>
+
+    <!-- constelacion de estrellas -->
+    <div class="story__slot" data-slot="page-24">
+      <div class="heart-constellation-stage" id="page24ConstellationStage">
+        <svg
+          class="heart-constellation-svg"
+          viewBox="0 0 360 320"
+          role="img"
+          aria-label="Constelación de estrellas en forma de corazón"
+        >
+          <defs>
+            <radialGradient id="p24HeartGlow" cx="50%" cy="48%" r="55%">
+              <stop offset="0%" stop-color="#fff3b0" stop-opacity="0.32" />
+              <stop offset="55%" stop-color="#ff8fab" stop-opacity="0.14" />
+              <stop offset="100%" stop-color="#ff8fab" stop-opacity="0" />
+            </radialGradient>
+            <filter id="p24StarGlow" x="-60%" y="-60%" width="220%" height="220%">
+              <feGaussianBlur stdDeviation="3.2" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+
+          <!-- Halo suave de fondo -->
+          <ellipse cx="180" cy="162" rx="135" ry="118" fill="url(#p24HeartGlow)" />
+
+          <!-- Líneas de constelación -->
+          <g class="p24-lines" fill="none" stroke="rgba(255, 243, 176, 0.45)" stroke-width="1.25" stroke-dasharray="3 4">
+            <polyline points="180,278 118,224 62,154 58,96 98,56 150,68 180,104 210,68 262,56 302,96 298,154 242,224 180,278" />
+            <line x1="180" y1="104" x2="180" y2="278" opacity="0.22" />
+            <line x1="98" y1="56" x2="262" y2="56" opacity="0.16" />
+          </g>
+
+          <!-- Estrellas del corazón -->
+          <g class="p24-stars" filter="url(#p24StarGlow)">
+            <circle class="p24-star p24-star--1" cx="180" cy="278" r="4.6" fill="#fff3b0" />
+            <circle class="p24-star p24-star--2" cx="118" cy="224" r="3.6" fill="#ffe082" />
+            <circle class="p24-star p24-star--3" cx="62" cy="154" r="4.2" fill="#ffffff" />
+            <circle class="p24-star p24-star--4" cx="58" cy="96" r="3.4" fill="#fff3b0" />
+            <circle class="p24-star p24-star--5" cx="98" cy="56" r="4.8" fill="#ffffff" />
+            <circle class="p24-star p24-star--6" cx="150" cy="68" r="3.5" fill="#ffd6e0" />
+            <circle class="p24-star p24-star--7" cx="180" cy="104" r="4.1" fill="#fff3b0" />
+            <circle class="p24-star p24-star--8" cx="210" cy="68" r="3.5" fill="#ffd6e0" />
+            <circle class="p24-star p24-star--9" cx="262" cy="56" r="4.8" fill="#ffffff" />
+            <circle class="p24-star p24-star--10" cx="302" cy="96" r="3.4" fill="#fff3b0" />
+            <circle class="p24-star p24-star--11" cx="298" cy="154" r="4.2" fill="#ffffff" />
+            <circle class="p24-star p24-star--12" cx="242" cy="224" r="3.6" fill="#ffe082" />
+          </g>
+
+          <!-- Polvo de estrellas decorativo -->
+          <g class="p24-dust" fill="#fff8d6">
+            <circle cx="132" cy="138" r="1.7" opacity="0.7" />
+            <circle cx="228" cy="136" r="1.6" opacity="0.65" />
+            <circle cx="152" cy="202" r="1.8" opacity="0.6" />
+            <circle cx="208" cy="204" r="1.5" opacity="0.7" />
+            <circle cx="38" cy="196" r="1.9" opacity="0.55" />
+            <circle cx="322" cy="192" r="1.8" opacity="0.55" />
+          </g>
+        </svg>
+
+        <div class="heart-constellation-center" aria-hidden="false">
+          <span class="heart-constellation-label">Siempre tú</span>
+          <span class="heart-constellation-sub">Serás mi universo</span>
+        </div>
+      </div>
+    </div>
+    </div>
+    </article>
+    
+    <!-- PÁGINA 25 -->
+     
+    <article class="page page--25" data-page="25" data-requires-interaction="false">
+      <div class="page__content text-center">
+        
+        <div class="story__slot" data-slot="page-25">
+          <div class="finale-stage" id="page25FinaleStage">
+            <svg class="finale-svg" viewBox="0 0 600 340" role="img" aria-label="Continuará, porque nos esperan más aventuras juntos">
+              <defs>
+                <filter id="p25Glow" x="-40%" y="-40%" width="180%" height="180%">
+                  <feGaussianBlur stdDeviation="4" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+
+                <path id="p25Star" d="M4.55 0l1.4 2.85 3.15.45-2.28 2.22.54 3.13-2.81-1.48-2.81 1.48.53-3.13L0 3.3l3.14-.45z" />
+                <path id="p25Heart" d="M2.9 0c-.37 0-.7.18-.9.47C1.8.18 1.47 0 1.1 0 .49 0 0 .49 0 1.1 0 2.6 1.56 4 2 4s2-1.4 2-2.9C4 .49 3.51 0 2.9 0z" />
+                <path id="p25Flake" d="M5 0v10M0 5h10M1.5 1.5l7 7M8.5 1.5l-7 7" stroke-linecap="round" />
+              </defs>
+              
+              <!-- Destello -->
+               <circle class="p25-splash-dot" cx="300" cy="170" r="8" fill="#FFFDF0" />
+               <circle class="p25-splash-ring" cx="300" cy="170" r="14" fill="none" stroke="#FFF6B3" stroke-width="6" />
+
+               <g id="page25Particles" filter="url(#p25Glow)"></g>
+            </svg>
+
+            <div class="p25-container" aria-hidden="true">
+              <h1 class="p25-line-main" id="p25TypeMain" data-text="Continuará..."></h1>
+              <p class="p25-line-sub" id="p25TypeSub" data-text="Porque nos esperan más aventuras juntos"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+<!-- PÁGINA 26 contraportada -->
+<article class="page page--back-cover my-auto text-center w-100" data-page="26" data-requires-interaction="false" aria-hidden="true" hidden>
+  <div class="page__content">
+    <div class="book-cover book-cover--back mx-auto">
+      <div class="book-cover__inner d-flex flex-column justify-content-center align-items-center">
+        <p class="christmas-title christmas-gold-gif back-cover__title">Escrito e ilustrado por MV</p>
+        <span class="back-cover__seal">Te Amo</span>
+
+        <button
+          type="button"
+          class="back-cover__back-btn"
+          id="backCoverPrevBtn"
+          aria-label="Regresar a la página anterior"
+        >
+          <span aria-hidden="true">←</span>
+          <span>Regresar</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</article>
+
+  
+ <!-- Flechas -->
+<nav class="story__nav d-none align-items-center justify-content-center gap-4 mt-3" id="storyNav" aria-label="Navegación del cuento" hidden>
+        <button type="button" class="nav-arrow-btn" id="prevPageBtn" aria-label="Página anterior">
+        <i class="bi bi-chevron-left" aria-hidden="true"></i>
+      </button>
+
+      <span class="story__counter" id="pageIndicator">1 / 26</span>
+
+      <button type="button" class="nav-arrow-btn" id="nextPageBtn" aria-label="Página siguiente">
+        <i class="bi bi-chevron-right" aria-hidden="true"></i>
+      </button>
+    </nav>
+  </main>
+
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> 
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> 
+  <script src="script.js"></script>
+    
+</body>
+</html>

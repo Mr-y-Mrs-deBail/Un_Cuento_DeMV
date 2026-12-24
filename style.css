@@ -4259,7 +4259,25 @@ body.p14-next-lit #nextPageBtn::after {
 }
 
 .page21-kid-wrapper {
+  transition: opacity 0.45s ease;
   will-change: opacity;
+}
+
+.page21-kid-wrapper .kid-hair,
+.page21-kid-wrapper .kid-shirt,
+.page21-kid-wrapper .kid-skin,
+.page21-kid-wrapper .kid-ears,
+.page21-kid-wrapper .kid-eyes,
+.page21-kid-wrapper .kid-hair__bangs,
+.page21-kid-wrapper .kid-brows,
+.page21-kid-wrapper .kid-cheeks,
+.page21-kid-wrapper .kid-nose,
+.page21-kid-wrapper .kid-mouth,
+.page21-kid-wrapper .page21-hands,
+.page21-kid-wrapper .page21-hand-circle,
+.page21-kid-wrapper > path {
+  transition: opacity 0.45s ease;
+  transition-delay: 0s;
 }
 
 .kid-gift-stage.is-gifted .page21-kid-wrapper .kid-hair,
@@ -4275,9 +4293,10 @@ body.p14-next-lit #nextPageBtn::after {
 .kid-gift-stage.is-gifted .page21-kid-wrapper .page21-hands,
 .kid-gift-stage.is-gifted .page21-kid-wrapper .page21-hand-circle,
 .kid-gift-stage.is-gifted .page21-kid-wrapper > path {
-  opacity: 0;
+  opacity: 0 !important;
   pointer-events: none;
-  transition: opacity 0.35s ease;
+  transition: opacity 0.45s ease;
+  transition-delay: 0s;
 }
 
 .page21-hand-circle {
@@ -4291,8 +4310,7 @@ body.p14-next-lit #nextPageBtn::after {
   transform-box: fill-box;
   transform-origin: center;
   transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
-  backface-visibility: hidden;
-  transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
   will-change: transform;
 }
 
@@ -4977,9 +4995,9 @@ body.p14-next-lit #nextPageBtn::after {
   margin: 0;
   min-height: 1.25em;
   padding: 0.14em 0.35em;
-  font-size: clamp(2.35rem, 8vw, 6rem);
+  font-size: clamp(3rem, 10.8vw, 7.2rem);
   font-weight: 800;
-  line-height: 1.24;
+  line-height: 1.22;
   letter-spacing: 0.02em;
   text-align: center;
   max-width: 100%;
@@ -5003,8 +5021,8 @@ body.p14-next-lit #nextPageBtn::after {
   font-family: "Rancho", cursive;
   margin: 0;
   color: #fffbe0;
-  font-size: clamp(1.15rem, 4.2vw, 1.65rem);
-  line-height: 1.35;
+  font-size: clamp(1.5rem, 5.6vw, 2.35rem);
+  line-height: 1.32;
   max-width: min(36ch, 100%);
   text-align: center;
   text-shadow: 0 0 10px rgba(255, 245, 177, 0.25);
@@ -5133,8 +5151,8 @@ body.is-back-cover .story,
 .page--back-cover .back-cover__title {
   margin-left: auto;
   margin-right: auto;
-  font-size: clamp(1.75rem, 6.4vw, 3.1rem);
-  line-height: 1.24;
+  font-size: clamp(2.35rem, 8.6vw, 4.25rem);
+  line-height: 1.2;
   max-width: 18ch;
 }
 

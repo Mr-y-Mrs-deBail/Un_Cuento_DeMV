@@ -257,14 +257,14 @@
   const page4NoBtn = document.getElementById('page4NoBtn');
   const page4TeaseEl = document.getElementById('page4MissionTease');
 
-  if (page4El && page4Index >= 0 && page4Stage && page4YesBtn && page4NoBtn) {
+if (page4El && page4Index >= 0 && page4Stage && page4YesBtn && page4NoBtn) {
     const sadMessages = [
-      '¿En serio ibas a decir que no, amor?',
-      '¡Buuuu! ¿No quieres buscar el lindo regalo conmigo, amor En serio?',
-      '¡Uy! Se resbaló el "No", amor... así que mejor presiona el "Sí" Uyyyyyy⭐',
-      '¡Ups! Te equivocaste de botón seguramente, mi súper esposo, ¿verdad?',
+      '¿En serio ibas a decir que no amor?',
+      '¡Buuuuuu! ¿No quieres buscar el lindo regalo conmigo? <br> En serio amor',
+      '¡Uy! <br> Se resbaló el "No" amor... <br> Así que mejor presiona el "Sí" Uyyyyyy⭐',
+      '¡Ups! Te equivocaste de botón seguramente, <br> mi súper esposo ¿verdad?',
       '¡Casi! Pero esta misión solo acepta un "Sí"❤️',
-      '¡Ya dime que sí, no seas malo conmigo, mi amor! Mmmmm'
+      '¡Ya dime que sí, no seas malo conmigo mi amor! Mmmmm'
     ];
 
     let teaseIndex = 0;
@@ -274,9 +274,9 @@
       window.storyLockPage(page4Index);
     }
 
-    function showSadTease() {
+function showSadTease() {
       if (!page4TeaseEl) return;
-      page4TeaseEl.textContent = sadMessages[teaseIndex % sadMessages.length];
+      page4TeaseEl.innerHTML = sadMessages[teaseIndex % sadMessages.length];
       teaseIndex += 1;
       page4TeaseEl.classList.add('is-visible');
     }
@@ -1967,7 +1967,7 @@ function createHumanFootprint(angleDeg, side) {
       cartaBtn.classList.toggle('is-zoomed', zoomed);
       cartaBtn.setAttribute('aria-expanded', String(zoomed));
       if (hint) {
-        hint.textContent = zoomed ? 'Toca para cerrar' : 'Toca para acercar';
+        hint.textContent = zoomed ? 'Toca para cerrar amor' : 'Toca para acercar';
       }
     }
 
@@ -2067,7 +2067,6 @@ function createHumanFootprint(angleDeg, side) {
 // --- Página 20 ---
 
 (() => {
-  const LOG = '[P20]';
   const stage = document.getElementById('page20FlowerStage');
   const btn = document.getElementById('page20KidBtn');
   const page = btn ? btn.closest('.page') : null;
@@ -2076,20 +2075,7 @@ function createHumanFootprint(angleDeg, side) {
     ? createDestelloController(stage.querySelector('.cuento-destello'))
     : null;
 
-  console.log(LOG, 'init:', {
-    stage: !!stage,
-    btn: !!btn,
-    page: !!page,
-    pageIndex,
-    auraEl: !!stage?.querySelector('.page20-aura'),
-    confettiPieces: stage?.querySelectorAll('.p20-piece').length ?? 0,
-    reducedMotion: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
-  });
-
-  if (!stage || !btn) {
-    console.error(LOG, 'Falta stage o btn.');
-    return;
-  }
+  if (!stage || !btn) return;
 
   let isRevealed = stage.classList.contains('is-revealed');
   let burstTimer = null;
@@ -2101,56 +2087,32 @@ function createHumanFootprint(angleDeg, side) {
   function triggerConfettiBurst() {
     window.clearTimeout(burstTimer);
     stage.classList.remove('is-confetti-burst');
-    void stage.offsetWidth;
     stage.classList.add('is-confetti-burst');
 
     burstTimer = window.setTimeout(() => {
       stage.classList.remove('is-confetti-burst');
-    }, 2650);
-  }
-
-  function logGlowState(tag) {
-    const auraEl = stage.querySelector('.page20-aura');
-    const roseEl = stage.querySelector('.page20-magic-rose');
-    const pieceEl = stage.querySelector('.p20-piece');
-    const auraStyle = auraEl ? getComputedStyle(auraEl) : null;
-    const roseStyle = roseEl ? getComputedStyle(roseEl) : null;
-    const pieceStyle = pieceEl ? getComputedStyle(pieceEl) : null;
-
-    console.log(LOG, tag, {
-      stageClasses: [...stage.classList],
-      reducedMotion: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
-      auraOpacity: auraStyle?.opacity,
-      auraTransform: auraStyle?.transform,
-      roseOpacity: roseStyle?.opacity,
-      roseFilter: roseStyle?.filter,
-      pieceAnimName: pieceStyle?.animationName,
-    });
+    }, 1800);
   }
 
   function reveal() {
-    if (isRevealed || stage.classList.contains('is-revealed')) {
-      console.log(LOG, 'Ya estaba revelado.');
-      return;
-    }
+    if (isRevealed || stage.classList.contains('is-revealed')) return;
     isRevealed = true;
-    stage.classList.add('is-revealed');
     btn.setAttribute('aria-pressed', 'true');
-    triggerConfettiBurst();
 
     if (destelloCtrl) destelloCtrl.hide();
-    if (typeof completeStoryPageInteraction === 'function') {
-      completeStoryPageInteraction(page, pageIndex);
-    }
 
-    logGlowState('al hacer click / revelar');
-    requestAnimationFrame(() => logGlowState('siguiente frame (rAF)'));
-    setTimeout(() => logGlowState('a los 600ms'), 600);
+    requestAnimationFrame(() => {
+      stage.classList.add('is-revealed');
+      triggerConfettiBurst();
+
+      if (typeof completeStoryPageInteraction === 'function') {
+        completeStoryPageInteraction(page, pageIndex);
+      }
+    });
   }
 
   if (pageIndex >= 0 && typeof registerPageEnter === 'function') {
     registerPageEnter(pageIndex, () => {
-      console.log(LOG, 'registerPageEnter', { pageIndex, isRevealed });
       if (isRevealed) {
         if (typeof completeStoryPageInteraction === 'function') {
           completeStoryPageInteraction(page, pageIndex);
@@ -2165,67 +2127,69 @@ function createHumanFootprint(angleDeg, side) {
     });
   }
 
-  btn.addEventListener('click', () => {
-    console.log(LOG, 'click en page20KidBtn');
-    reveal();
-  });
+  btn.addEventListener('click', reveal, { passive: true });
 
   window.debugPage20 = () => {
     isRevealed = false;
     stage.classList.remove('is-revealed', 'is-confetti-burst');
     btn.setAttribute('aria-pressed', 'false');
-    void stage.offsetWidth;
     reveal();
   };
 })();
 
  // --- Página 21 ---
 
-  (() => {
-    const stage = document.getElementById('page21GiftStage');
-    const btn = document.getElementById('page21KidBtn');
-    const note = document.getElementById('page21GiftNote');
-    const page = btn ? btn.closest('.page') : null;
-    const pageIndex = getStoryPageIndex(page);
-    const destelloCtrl = typeof createDestelloController === 'function' && stage
-      ? createDestelloController(stage.querySelector('.cuento-destello'))
-      : null;
+(() => {
+  const stage = document.getElementById('page21GiftStage');
+  const btn = document.getElementById('page21KidBtn');
+  const note = document.getElementById('page21GiftNote');
+  const page = btn ? btn.closest('.page') : null;
+  const pageIndex = getStoryPageIndex(page);
+  const destelloCtrl = typeof createDestelloController === 'function' && stage
+    ? createDestelloController(stage.querySelector('.cuento-destello'))
+    : null;
 
-    if (!stage || !btn) return;
+  if (!stage || !btn) return;
 
-    let isGifted = stage.classList.contains('is-gifted');
+  let isGifted = stage.classList.contains('is-gifted');
 
-    function syncPage21LockState() {
-      if (!page) return;
-      if (isGifted || stage.classList.contains('is-gifted')) {
-        isGifted = true;
-        page.setAttribute('data-requires-interaction', 'false');
-        completeStoryPageInteraction(page, pageIndex);
-        if (destelloCtrl) destelloCtrl.hide();
-        return;
-      }
-      page.setAttribute('data-requires-interaction', 'true');
-      lockStoryPageIfRequired(page, pageIndex);
-      if (destelloCtrl) destelloCtrl.playAt('66%', '46%');
-    }
-
-    syncPage21LockState();
-
-    if (pageIndex >= 0 && typeof registerPageEnter === 'function') {
-      registerPageEnter(pageIndex, syncPage21LockState);
-    }
-
-    btn.addEventListener('click', () => {
-      if (isGifted || stage.classList.contains('is-gifted')) return;
+  function syncPage21OnEnter() {
+    if (!page) return;
+    if (isGifted || stage.classList.contains('is-gifted')) {
       isGifted = true;
+      page.setAttribute('data-requires-interaction', 'false');
+      completeStoryPageInteraction(page, pageIndex);
+      if (destelloCtrl) destelloCtrl.hide();
+      return;
+    }
+    page.setAttribute('data-requires-interaction', 'true');
+    lockStoryPageIfRequired(page, pageIndex);
+    if (destelloCtrl) destelloCtrl.playAt('66%', '46%');
+  }
+
+  syncPage21OnEnter();
+
+  if (pageIndex >= 0 && typeof registerPageEnter === 'function') {
+    registerPageEnter(pageIndex, syncPage21OnEnter);
+  }
+
+  btn.addEventListener('click', () => {
+    if (isGifted || stage.classList.contains('is-gifted')) return;
+    isGifted = true;
+    btn.setAttribute('aria-pressed', 'true');
+
+    if (destelloCtrl) destelloCtrl.hide();
+
+    requestAnimationFrame(() => {
       stage.classList.add('is-gifted');
-      btn.setAttribute('aria-pressed', 'true');
       if (note) {
         note.textContent = 'Solamente tú podías hacerla florecer así de lindo!';
       }
-      syncPage21LockState();
+      if (page) page.setAttribute('data-requires-interaction', 'false');
+      completeStoryPageInteraction(page, pageIndex);
     });
-  })();
+  }, { passive: true });
+})();
 
   // --- Página 22 ---
 
